@@ -122,15 +122,15 @@ header .brand{min-width:0}header .brand h1{overflow-wrap:anywhere}
 <main class="wrap">
 <header class="header"><div class="brand"><span class="logo">🎒</span><div><h1>Word Quest ⚔️</h1><div class="subtitle">Epic Slime Boss Battle • เลือกชุดศัพท์และเก็บความคืบหน้าร่วมกัน</div></div></div><span class="pill" id="saveBadge">💾 บันทึกคะแนน</span></header>
 <section class="wqCollectionHeader" aria-label="เลือกชุดคำศัพท์ของ Word Quest">
- <div class="wqCollectionHeading"><strong>🎮 เลือกชุดคำศัพท์ที่อยากเล่น</strong><span>เกมเดียว • 2 ชุด • รวม 512 คำ</span></div>
+ <div class="wqCollectionHeading"><strong>🎮 เลือกชุดคำศัพท์ที่อยากเล่น</strong><span>เกมเดียว • 2 ชุด • รวม 612 คำ</span></div>
  <nav class="wqCollectionTabs" aria-label="หมวดเกมท่องศัพท์">
   <a class="wqCollectionTab" href="index.html" aria-current="page"><span class="wqCollectionTabIcon">🌱</span><span><span class="wqCollectionTabTitle">R ขั้นต้น 1–9</span><span class="wqCollectionTabSmall">9 ตอน • 360 คำ • 9 บอส</span><span class="wqActiveTag">กำลังเล่นชุดนี้</span></span></a>
-  <a class="wqCollectionTab" href="quest-152.html" ><span class="wqCollectionTabIcon">🏆</span><span><span class="wqCollectionTabTitle">152 Zero to Hero</span><span class="wqCollectionTabSmall">4 ด่าน × 38 คำ • 1 บอส</span></span></a>
+  <a class="wqCollectionTab" href="quest-152.html" ><span class="wqCollectionTabIcon">🏆</span><span><span class="wqCollectionTabTitle">152 Zero to Hero</span><span class="wqCollectionTabSmall">7 ด่าน • 252 คำ • 1 บอส</span></span></a>
  </nav>
  <div class="wqCollectionProgress" aria-label="ความคืบหน้ารวมทั้งสองชุด">
-  <div class="wqCollectionProgressTitle"><span>⚔️ ความคืบหน้าทุกชุด</span><b id="wqCollectionTotal">0 / 1,024 ภารกิจ</b></div>
+  <div class="wqCollectionProgressTitle"><span>⚔️ ความคืบหน้าทุกชุด</span><b id="wqCollectionTotal">0 / 1,224 ภารกิจ</b></div>
   <div class="wqCollectionTrack"><i id="wqCollectionFill"></i></div>
-  <div class="wqCollectionSplit"><span id="wqProgressR">🌱 R ขั้นต้น: 0/720</span><span id="wqProgress152">🏆 152 Zero to Hero: 0/304</span></div>
+  <div class="wqCollectionSplit"><span id="wqProgressR">🌱 R ขั้นต้น: 0/720</span><span id="wqProgress152">🏆 152 Zero to Hero: 0/504</span></div>
  </div>
 </section>
 
@@ -158,12 +158,12 @@ header .brand{min-width:0}header .brand h1{overflow-wrap:anywhere}
     const old=read('word-quest-series-v1');const special=read('wq_152_zero_to_hero_v1');
     const bosses=old&&old.bosses&&typeof old.bosses==='object'?Object.values(old.bosses):[];
     const r=Math.min(720,bosses.reduce((sum,b)=>sum+n(b?.quiz)+n(b?.spell),0));
-    const t=Math.min(304,n(special?.passed?.quiz)+n(special?.passed?.spell));
+    const t=Math.min(504,n(special?.passed?.quiz)+n(special?.passed?.spell));
     const $=id=>document.getElementById(id);
-    if($('wqCollectionTotal'))$('wqCollectionTotal').textContent=(r+t).toLocaleString('en-US')+' / 1,024 ภารกิจ';
-    if($('wqCollectionFill'))$('wqCollectionFill').style.width=((r+t)/1024*100)+'%';
+    if($('wqCollectionTotal'))$('wqCollectionTotal').textContent=(r+t).toLocaleString('en-US')+' / 1,224 ภารกิจ';
+    if($('wqCollectionFill'))$('wqCollectionFill').style.width=((r+t)/1224*100)+'%';
     if($('wqProgressR'))$('wqProgressR').textContent='🌱 R ขั้นต้น: '+r+'/720';
-    if($('wqProgress152'))$('wqProgress152').textContent='🏆 152 Zero to Hero: '+t+'/304';
+    if($('wqProgress152'))$('wqProgress152').textContent='🏆 152 Zero to Hero: '+t+'/504';
   }
   window.wqSyncCollections=sync;
   window.addEventListener('pageshow',sync);
