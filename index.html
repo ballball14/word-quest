@@ -103,6 +103,19 @@ header .brand{min-width:0}header .brand h1{overflow-wrap:anywhere}
 .wqCollectionSplit{display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px 16px;font-size:11px;color:#75809a;font-weight:750}
 @media(max-width:540px){.wqCollectionHeader{padding:10px;border-radius:17px}.wqCollectionTabs{gap:6px}.wqCollectionTab{padding:9px 7px;gap:6px;min-height:82px}.wqCollectionTabIcon{font-size:21px}.wqCollectionTabTitle{font-size:12px}.wqCollectionTabSmall{font-size:10px}.wqCollectionHeading strong{font-size:12px}.wqCollectionHeading span{font-size:11px}}
 @media print{.wqCollectionHeader{display:none!important}}
+
+/* Quick Answer Flow: keep the Next button accessible on iPad without scrolling. */
+.quickNext{position:fixed!important;z-index:80;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,720px);margin:0!important;padding:10px 15px calc(12px + env(safe-area-inset-bottom,0px));border:1px solid #dddafa;border-radius:19px 19px 0 0;background:rgba(255,255,255,.97);box-shadow:0 -5px 22px #24215229;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.quickNext .btn{min-height:56px;font-size:18px;box-shadow:0 3px 12px #5644ad20;touch-action:manipulation}
+.hasQuickNext{padding-bottom:110px!important}
+.answerExample{margin-top:9px;border-radius:12px;background:#ffffffc7;border:1px solid #dddff1;overflow:hidden}
+.answerExample summary{display:block;list-style:none;cursor:pointer;padding:11px 12px;font-weight:850;color:#5146ab;font-size:14px;touch-action:manipulation}
+.answerExample summary::-webkit-details-marker{display:none}
+.answerExample summary::after{content:' ▾';float:right}
+.answerExample[open] summary::after{content:' ▴'}
+.answerExample .sentence{margin:0;border-radius:0;border:0;border-top:1px solid #e7e4f5;padding:10px 12px}
+@media(min-width:760px){.quickNext{bottom:14px;width:min(calc(100% - 32px),620px);border-radius:18px}.hasQuickNext{padding-bottom:130px!important}}
+@media print{.quickNext{display:none!important}}
 </style>
 </head>
 <body>
@@ -565,10 +578,18 @@ function answer(data){
  else{run.streak=0;run.missed.push(current().id)}
  state.active=run;save();renderGame();if(data.ok&&run.answered.damage===1)bossStrike();
 }
+function focusNextQuestion(){
+ requestAnimationFrame(()=>{
+   const target=app.querySelector('.question');
+   if(!target)return;
+   const top=Math.max(0,window.scrollY+target.getBoundingClientRect().top-110);
+   window.scrollTo({top,behavior:'auto'});
+ });
+}
 function next(){
  if(run.answered===null){run.missed.push(current().id);run.streak=0;if(level<5)markBoss(run.mode,current().id,'skip')}
  run.pos++;run.answered=null;run.spellPicks=[];run.spellVariant=0;run.spellHint=false;state.active=run;save();
- if(run.pos>=run.order.length)endGame();else renderGame();
+ if(run.pos>=run.order.length)endGame();else{renderGame();focusNextQuestion()}
 }
 function endGame(){
  const st=stageStats(run.level),old=Number(st[run.mode]||0),improved=!run.retry&&run.correct>old;
@@ -584,13 +605,13 @@ function renderGame(){
  <div class="options">${opts.map((opt,i)=>`<button class="option ${answered?(opt.id===w.id?'ok':run.answered.choice===i?'bad':''):''}" data-choice="${i}" ${answered?'disabled':''}>${escapeHTML(run.direction==='en'?opt.th:wordLabel(opt))} ${answered&&opt.id===w.id?' ✅':answered&&run.answered.choice===i?' ❌':''}</button>`).join('')}</div>`:
  `<div class="question"><div class="emoji">${w.em}</div><div class="word">${escapeHTML(w.th)}</div><div class="tip">🧩 เรียงตัวอักษรให้เป็นภาษาอังกฤษ</div></div>
  ${spellBoardHTML(w,run)}`;
- app.innerHTML=`${crumb(true)}<section class="panel gameBox"><div class="row between"><h2>${title(level)} <small style="font-weight:500;color:#7f87a1">· ${run.mode==='quiz'?'ทายศัพท์':'สะกดคำ'}</small></h2><span class="pill">ข้อ ${run.pos+1} / ${run.order.length}</span></div>
+ app.innerHTML=`${crumb(true)}<section class="panel gameBox ${answered?'hasQuickNext':''}"><div class="row between"><h2>${title(level)} <small style="font-weight:500;color:#7f87a1">· ${run.mode==='quiz'?'ทายศัพท์':'สะกดคำ'}</small></h2><span class="pill">ข้อ ${run.pos+1} / ${run.order.length}</span></div>
  <div class="progress" style="margin-top:13px"><i style="width:${run.pos/run.order.length*100}%"></i></div>
  ${bossBattlePanel()}
  ${audioBar(w.en,w.ex)}
  <div class="statRow"><div class="stat"><small>⭐ คะแนน</small><b>${run.correct}</b></div><div class="stat"><small>🔥 ตอบถูกติด</small><b>${run.streak}</b></div><div class="stat"><small>🏆 คอมโบสูงสุด</small><b>${run.bestStreak}</b></div></div>${input}
- ${answered?`<div class="feedback ${correct?'':'bad'}"><strong>${correct?['🎉 เยี่ยมเลย! +1 ดาว','⭐ ถูกต้อง เก่งมาก!','🚀 สุดยอด ไปต่อเลย!'][run.pos%3]:'💡 คำตอบที่ถูกคือ '+escapeHTML(wordLabel(w))}</strong><div><b>${escapeHTML(wordLabel(w))}</b> = ${escapeHTML(w.th)}</div><div class="sentence"><strong>ตัวอย่างประโยค</strong><div>${escapeHTML(w.ex)}</div><div class="thai">${escapeHTML(w.tx)}</div><button class="btn sm secondary" id="readExample" style="margin-top:9px">🔊 ฟังประโยค</button></div></div>`:''}
- <div class="footerButtons"><button class="btn ${answered?'':'outline'}" id="next">${answered?'คำถัดไป →':'ข้ามคำนี้ →'}</button></div><div class="note" style="margin-top:10px;text-align:center">${answered?'อ่านประโยคตัวอย่าง แล้วกดคำถัดไปได้ทันที':'ยังไม่รู้คำตอบ? กดข้ามได้เลย โดยไม่ได้ดาวข้อนี้'}</div></section>`;
+ ${answered?`<div class="feedback ${correct?'':'bad'}"><strong>${correct?['🎉 เยี่ยมเลย! +1 ดาว','⭐ ถูกต้อง เก่งมาก!','🚀 สุดยอด ไปต่อเลย!'][run.pos%3]:'💡 คำตอบที่ถูกคือ '+escapeHTML(wordLabel(w))}</strong><div><b>${escapeHTML(wordLabel(w))}</b> = ${escapeHTML(w.th)}</div><details class="answerExample"><summary>📖 ดูประโยคตัวอย่างและฟังเสียง</summary><div class="sentence"><strong>ตัวอย่างประโยค</strong><div>${escapeHTML(w.ex)}</div><div class="thai">${escapeHTML(w.tx)}</div><button class="btn sm secondary" id="readExample" style="margin-top:9px">🔊 ฟังประโยค</button></div></details></div>`:''}
+ <div class="footerButtons ${answered?'quickNext':''}"><button class="btn ${answered?'':'outline'}" id="next">${answered?'คำถัดไป →':'ข้ามคำนี้ →'}</button></div><div class="note" style="margin-top:10px;text-align:center">${answered?'ดูประโยคตัวอย่างเพิ่มเติมได้ โดยไม่ต้องเลื่อนลงไปกดคำถัดไป':'ยังไม่รู้คำตอบ? กดข้ามได้เลย โดยไม่ได้ดาวข้อนี้'}</div></section>`;
  bindCrumbs();bindBattleControls();app.querySelector('#next').onclick=next;bindAudioBar(w.en,w.ex);if(!answered)autoRead('game:'+run.episodeId+':'+run.level+':'+run.mode+':'+run.pos,run.mode==='quiz'&&run.direction==='th'?'':w.en,'','front');
  if(run.mode==='quiz'){
    app.querySelector('#swap').onclick=()=>{run.direction=run.direction==='en'?'th':'en';state.active=run;save();renderGame()};
@@ -690,7 +711,7 @@ const examCurrent=()=>examWord(examRun.order[examRun.pos]);
 const examQuestionMode=()=>examRun.mode==='mixed'?(examRun.pos%2===0?'quiz':'spell'):examRun.mode;
 function examOptions(w){const others=allWords().filter(x=>x.key!==w.key&&clean(x.th)!==clean(w.th)&&clean(x.en)!==clean(w.en));const picked=[],usedMeaning=new Set([clean(w.th)]),usedWord=new Set([clean(w.en)]);const shuffled=shuffle(others);for(const v of shuffled){if(usedMeaning.has(clean(v.th))||usedWord.has(clean(v.en)))continue;picked.push(v);usedMeaning.add(clean(v.th));usedWord.add(clean(v.en));if(picked.length===3)break}return shuffle([w,...picked])}
 function examAnswer(ok,extra={}){if(examRun.answered!==null)return;examRun.answered={ok,...extra};if(ok){examRun.correct++;examRun.streak++;examRun.bestStreak=Math.max(examRun.bestStreak,examRun.streak)}else{examRun.missed.push(examRun.order[examRun.pos]);examRun.streak=0}state.activeExam=examRun;save();renderExamQuestion()}
-function examNext(){if(examRun.answered===null){examRun.missed.push(examRun.order[examRun.pos]);examRun.streak=0}examRun.pos++;examRun.answered=null;examRun.spellPicks=[];examRun.spellVariant=0;examRun.spellHint=false;state.activeExam=examRun;save();if(examRun.pos>=examRun.total)finishExam();else renderExamQuestion()}
+function examNext(){if(examRun.answered===null){examRun.missed.push(examRun.order[examRun.pos]);examRun.streak=0}examRun.pos++;examRun.answered=null;examRun.spellPicks=[];examRun.spellVariant=0;examRun.spellHint=false;state.activeExam=examRun;save();if(examRun.pos>=examRun.total)finishExam();else{renderExamQuestion();focusNextQuestion()}}
 function finishExam(){const key=examRun.mode+':'+examRun.total,old=examBest(examRun.mode,examRun.total);const improved=examRun.correct>old;state.exams.best[key]=Math.max(old,examRun.correct);state.exams.history.unshift({mode:examRun.mode,total:examRun.total,score:examRun.correct,at:new Date().toISOString(),bestStreak:examRun.bestStreak});state.exams.history=state.exams.history.slice(0,100);state.activeExam=null;save();renderExamFinish(improved);if(improved)confetti()}
 function renderExamQuestion(){stopSpeech();view='exam';const w=examCurrent(),qmode=examQuestionMode(),ans=examRun.answered,opts=qmode==='quiz'?examOptions(w):[],other=ans!==null;
 // Options are deterministic for a particular question and persist across reloads or answer rerenders.
@@ -698,12 +719,12 @@ if(qmode==='quiz'){
  if(!examRun.options||examRun.optionsPos!==examRun.pos){examRun.options=opts.map(x=>x.key);examRun.optionsPos=examRun.pos;state.activeExam=examRun;save()}
 }
 const choices=qmode==='quiz'?examRun.options.map(examWord):[];
-app.innerHTML=`${toolCrumb('🏆 สอบรวมทุกตอน')}<section class="panel gameBox"><div class="row between"><div><span class="eyebrow">EXAM CHALLENGE</span><h2>${examTypes[examRun.mode]}</h2></div><span class="pill">ข้อ ${examRun.pos+1}/${examRun.total}</span></div><div class="progress" style="margin-top:13px"><i style="width:${examRun.pos/examRun.total*100}%"></i></div><div class="statRow"><div class="stat"><small>⭐ คะแนน</small><b>${examRun.correct}</b></div><div class="stat"><small>🔥 คอมโบ</small><b>${examRun.streak}</b></div><div class="stat"><small>🏆 สูงสุด</small><b>${examRun.bestStreak}</b></div></div>
+app.innerHTML=`${toolCrumb('🏆 สอบรวมทุกตอน')}<section class="panel gameBox ${other?'hasQuickNext':''}"><div class="row between"><div><span class="eyebrow">EXAM CHALLENGE</span><h2>${examTypes[examRun.mode]}</h2></div><span class="pill">ข้อ ${examRun.pos+1}/${examRun.total}</span></div><div class="progress" style="margin-top:13px"><i style="width:${examRun.pos/examRun.total*100}%"></i></div><div class="statRow"><div class="stat"><small>⭐ คะแนน</small><b>${examRun.correct}</b></div><div class="stat"><small>🔥 คอมโบ</small><b>${examRun.streak}</b></div><div class="stat"><small>🏆 สูงสุด</small><b>${examRun.bestStreak}</b></div></div>
 ${audioBar(w.en,w.ex)}
 ${qmode==='quiz'?`<h3 style="margin-top:16px">🎯 ทายคำศัพท์ให้ถูกต้อง</h3><div class="question"><span class="emoji">${w.em}</span><span class="word">${escapeHTML(examRun.direction==='en'?wordLabel(w):w.th)}</span><span class="tip">${examRun.direction==='en'?'ภาษาไทยหมายถึงอะไร?':'ภาษาอังกฤษคือคำไหน?'}</span></div><div class="options">${choices.map((x,i)=>`<button class="option ${other?(x.key===w.key?'ok':ans.choice===i?'bad':''):''}" data-exchoice="${i}" ${other?'disabled':''}>${escapeHTML(examRun.direction==='en'?x.th:wordLabel(x))} ${other&&x.key===w.key?'✅':other&&ans.choice===i?'❌':''}</button>`).join('')}</div>`:
 `<h3 style="margin-top:16px">🧩 เรียงตัวอักษรภาษาอังกฤษ</h3><div class="question"><span class="emoji">${w.em}</span><span class="word">${escapeHTML(w.th)}</span></div>${spellBoardHTML(w,examRun)}`}
-${other?`<div class="feedback ${ans.ok?'':'bad'}"><strong>${ans.ok?'🎉 ถูกต้อง! ได้ 1 ดาว':'💡 ลองทบทวนคำนี้อีกครั้งนะ'}</strong><div><b>${escapeHTML(wordLabel(w))}</b> = ${escapeHTML(w.th)}</div><div class="sentence"><strong>🇬🇧 ${escapeHTML(w.ex)}</strong><div class="thai">🇹🇭 ${escapeHTML(w.tx)}</div></div></div>`:''}
-<div class="footerButtons"><button id="examNext" class="btn ${other?'':'outline'}">${other?'คำถัดไป →':'ข้ามคำนี้ →'}</button></div><div class="row between" style="margin-top:12px"><span class="note">📘 ตอน ${w.episodeId} • คำ ${w.id+1}</span><button class="control" id="examExit">🏠 กลับเมนู (บันทึกค้างไว้)</button></div></section>`;
+${other?`<div class="feedback ${ans.ok?'':'bad'}"><strong>${ans.ok?'🎉 ถูกต้อง! ได้ 1 ดาว':'💡 ลองทบทวนคำนี้อีกครั้งนะ'}</strong><div><b>${escapeHTML(wordLabel(w))}</b> = ${escapeHTML(w.th)}</div><details class="answerExample"><summary>📖 ดูประโยคตัวอย่าง</summary><div class="sentence"><strong>🇬🇧 ${escapeHTML(w.ex)}</strong><div class="thai">🇹🇭 ${escapeHTML(w.tx)}</div></div></details></div>`:''}
+<div class="footerButtons ${other?'quickNext':''}"><button id="examNext" class="btn ${other?'':'outline'}">${other?'คำถัดไป →':'ข้ามคำนี้ →'}</button></div><div class="row between" style="margin-top:12px"><span class="note">📘 ตอน ${w.episodeId} • คำ ${w.id+1}</span><button class="control" id="examExit">🏠 กลับเมนู (บันทึกค้างไว้)</button></div></section>`;
 toolBack();app.querySelector('#examNext').onclick=examNext;app.querySelector('#examExit').onclick=renderExamMenu;bindAudioBar(w.en,w.ex);
 if(!other)autoRead('exam:'+examRun.mode+':'+examRun.total+':'+examRun.pos,qmode==='spell'||examRun.direction==='en'?w.en:'','','front');else autoRead('exam-answer:'+examRun.mode+':'+examRun.total+':'+examRun.pos,'',w.ex,'back');
 if(qmode==='quiz'){app.querySelectorAll('[data-exchoice]').forEach(btn=>btn.onclick=()=>{const i=Number(btn.dataset.exchoice);examAnswer(choices[i].key===w.key,{choice:i})})}
