@@ -1,0 +1,3706 @@
+[
+  {
+    "id": 1,
+    "name": "R2 Quest 1",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 1",
+    "emoji": "🐉",
+    "words": [
+      {
+        "en": "miserable",
+        "th": "ทุกข์ระทม",
+        "em": "😢",
+        "ex": "The lost puppy looked miserable.",
+        "tx": "ลูกสุนัขที่หลงทางดูทุกข์ใจมาก",
+        "hint": "เศร้าหรือทุกข์ใจอย่างมาก",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "shower",
+        "th": "ฝักบัว (อาบน้ำ)",
+        "em": "💬",
+        "ex": "I took a shower after playing football.",
+        "tx": "ฉันอาบน้ำหลังเล่นฟุตบอล",
+        "hint": "ฝักบัว (อาบน้ำ)",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "volunteer",
+        "th": "อาสาสมัคร",
+        "em": "🐾",
+        "ex": "Many students volunteer to clean the beach.",
+        "tx": "นักเรียนหลายคนอาสาช่วยทำความสะอาดชายหาด",
+        "hint": "อาสาสมัคร",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "instructor",
+        "th": "ผู้สอน",
+        "em": "🧭",
+        "ex": "Our swimming instructor teaches us to swim.",
+        "tx": "ครูสอนว่ายน้ำสอนพวกเราว่ายน้ำ",
+        "hint": "ผู้สอน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "part-time",
+        "th": "ไม่เต็มเวลา, นอกเวลา",
+        "em": "🧪",
+        "ex": "My brother has a part-time job on weekends.",
+        "tx": "พี่ชายของฉันทำงานพิเศษในวันหยุด",
+        "hint": "ไม่เต็มเวลา, นอกเวลา",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "support",
+        "th": "สนับสนุน, ส่งเสริม",
+        "em": "🎓",
+        "ex": "My parents support my dream of becoming a doctor.",
+        "tx": "พ่อแม่สนับสนุนความฝันของฉันที่จะเป็นหมอ",
+        "hint": "สนับสนุน, ส่งเสริม",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "sparkling",
+        "th": "เป็นประกาย",
+        "em": "🌿",
+        "ex": "The stars look sparkling in the night sky.",
+        "tx": "ดวงดาวดูเป็นประกายบนท้องฟ้ายามค่ำคืน",
+        "hint": "เป็นประกาย",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "despair",
+        "th": "ความสิ้นหวัง",
+        "em": "💡",
+        "ex": "Do not fall into despair when a test is hard.",
+        "tx": "อย่าสิ้นหวังเมื่อข้อสอบยาก",
+        "hint": "ความสิ้นหวัง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "vanish",
+        "th": "อันตรธานหายไป",
+        "em": "🧩",
+        "ex": "The rainbow seemed to vanish behind the clouds.",
+        "tx": "สายรุ้งดูเหมือนจะหายไปหลังเมฆ",
+        "hint": "อันตรธานหายไป",
+        "alt": [
+          "disappear"
+        ],
+        "pos": "v."
+      },
+      {
+        "en": "unwilling",
+        "th": "ไม่เต็มใจ",
+        "em": "🎯",
+        "ex": "He was unwilling to leave his friends.",
+        "tx": "เขาไม่เต็มใจจากเพื่อน ๆ ไป",
+        "hint": "ไม่เต็มใจ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "grant",
+        "th": "อนุญาต, มอบให้",
+        "em": "📚",
+        "ex": "The teacher will grant us permission to go.",
+        "tx": "คุณครูจะอนุญาตให้พวกเราไป",
+        "hint": "อนุญาต, มอบให้",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "fateful",
+        "th": "ชี้ชะตา",
+        "em": "🧠",
+        "ex": "It was a fateful day for the little prince.",
+        "tx": "วันนั้นเป็นวันสำคัญที่เปลี่ยนชะตาของเจ้าชายน้อย",
+        "hint": "ชี้ชะตา",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "fate",
+        "th": "ชะตากรรม",
+        "em": "✨",
+        "ex": "The hero tried to change his fate.",
+        "tx": "วีรบุรุษพยายามเปลี่ยนชะตากรรมของตน",
+        "hint": "ชะตากรรม",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "weep",
+        "th": "ร้องไห้คร่ำครวญ",
+        "em": "🏆",
+        "ex": "The baby began to weep when he was hungry.",
+        "tx": "ทารกเริ่มร้องไห้เมื่อหิว",
+        "hint": "ร้องไห้คร่ำครวญ",
+        "alt": [
+          "wept"
+        ],
+        "pos": "v.",
+        "note": "อดีตของ weep คือ wept"
+      },
+      {
+        "en": "beg",
+        "th": "ร้องขอ",
+        "em": "🚀",
+        "ex": "The puppy seemed to beg for some food.",
+        "tx": "ลูกสุนัขดูเหมือนกำลังขออาหาร",
+        "hint": "ร้องขอ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "curse",
+        "th": "คำสาป",
+        "em": "🌈",
+        "ex": "The witch cast a curse in the fairy tale.",
+        "tx": "แม่มดร่ายคำสาปในนิทาน",
+        "hint": "คำสาป",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "argument",
+        "th": "การถกเถียง",
+        "em": "🔍",
+        "ex": "We settled the argument by talking calmly.",
+        "tx": "พวกเราแก้ข้อโต้เถียงด้วยการพูดคุยอย่างใจเย็น",
+        "hint": "การถกเถียง",
+        "alt": [
+          "quarrel"
+        ],
+        "pos": "n."
+      },
+      {
+        "en": "master",
+        "th": "เจ้านาย",
+        "em": "🛠️",
+        "ex": "The dog followed its master home.",
+        "tx": "สุนัขเดินตามเจ้านายกลับบ้าน",
+        "hint": "เจ้านาย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "swamp",
+        "th": "หนองน้ำ",
+        "em": "🌍",
+        "ex": "Frogs live in the swamp.",
+        "tx": "กบอาศัยอยู่ในหนองน้ำ",
+        "hint": "หนองน้ำ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "stubborn",
+        "th": "หัวดื้อ",
+        "em": "🎒",
+        "ex": "The stubborn goat would not move.",
+        "tx": "แพะหัวดื้อไม่ยอมขยับ",
+        "hint": "หัวดื้อ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "challenge",
+        "th": "ท้าทาย",
+        "em": "🦋",
+        "ex": "This puzzle is a fun challenge.",
+        "tx": "ปริศนานี้เป็นความท้าทายที่สนุก",
+        "hint": "ท้าทาย",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "hawk",
+        "th": "เหยี่ยว",
+        "em": "🌳",
+        "ex": "A hawk flew above the trees.",
+        "tx": "เหยี่ยวบินอยู่เหนือยอดไม้",
+        "hint": "เหยี่ยว",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "hawker",
+        "th": "พ่อค้าหาบเร่",
+        "em": "🍀",
+        "ex": "The hawker sold fruit near the park.",
+        "tx": "พ่อค้าหาบเร่ขายผลไม้ใกล้สวนสาธารณะ",
+        "hint": "พ่อค้าหาบเร่",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "suddenly",
+        "th": "ทันใดนั้น",
+        "em": "🪄",
+        "ex": "Suddenly, the lights went out.",
+        "tx": "ทันใดนั้นไฟก็ดับ",
+        "hint": "ทันใดนั้น",
+        "alt": [
+          "all of a sudden"
+        ],
+        "pos": "adv."
+      },
+      {
+        "en": "grate",
+        "th": "ตะแกรง / ขูดเป็นฝอย",
+        "em": "⚡",
+        "ex": "Please grate some cheese for the pizza.",
+        "tx": "ช่วยขูดชีสสำหรับพิซซ่าหน่อย",
+        "hint": "ตะแกรง / ขูดเป็นฝอย",
+        "alt": [],
+        "pos": "n./v."
+      },
+      {
+        "en": "claw",
+        "th": "กรงเล็บ",
+        "em": "🏫",
+        "ex": "A cat uses its claw to scratch.",
+        "tx": "แมวใช้กรงเล็บข่วน",
+        "hint": "กรงเล็บ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "ingredient",
+        "th": "ส่วนผสม",
+        "em": "🎨",
+        "ex": "Flour is an ingredient in this cake.",
+        "tx": "แป้งเป็นส่วนผสมอย่างหนึ่งในเค้กนี้",
+        "hint": "ส่วนผสม",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "teaspoon",
+        "th": "ช้อนชา",
+        "em": "🧸",
+        "ex": "Add one teaspoon of sugar.",
+        "tx": "เติมน้ำตาลหนึ่งช้อนชา",
+        "hint": "ช้อนชา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "seize",
+        "th": "จับ",
+        "em": "🗺️",
+        "ex": "The guard tried to seize the thief.",
+        "tx": "เจ้าหน้าที่รักษาความปลอดภัยพยายามจับขโมย",
+        "hint": "จับ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "prime",
+        "th": "ยอดเยี่ยม",
+        "em": "🪁",
+        "ex": "The prime goal is to help everyone learn.",
+        "tx": "เป้าหมายสำคัญที่สุดคือช่วยให้ทุกคนได้เรียนรู้",
+        "hint": "ยอดเยี่ยม",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "property",
+        "th": "ทรัพย์สิน",
+        "em": "🌺",
+        "ex": "Please respect other people's property.",
+        "tx": "โปรดเคารพทรัพย์สินของผู้อื่น",
+        "hint": "ทรัพย์สิน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "bruise",
+        "th": "รอยฟกช้ำ",
+        "em": "🎶",
+        "ex": "I got a small bruise on my knee.",
+        "tx": "ฉันมีรอยฟกช้ำเล็ก ๆ ที่หัวเข่า",
+        "hint": "รอยฟกช้ำ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "batter",
+        "th": "ทุบตี",
+        "em": "💎",
+        "ex": "Strong rain can batter the windows.",
+        "tx": "ฝนแรงสามารถกระหน่ำหน้าต่างได้",
+        "hint": "ทุบตี",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "outback",
+        "th": "ชนบทไกลกันดาร",
+        "em": "📖",
+        "ex": "Kangaroos live in the Australian outback.",
+        "tx": "จิงโจ้อาศัยอยู่ในชนบทห่างไกลของออสเตรเลีย",
+        "hint": "ชนบทไกลกันดาร",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "carol",
+        "th": "เพลงในวันคริสต์มาส",
+        "em": "⛵",
+        "ex": "We sang a Christmas carol together.",
+        "tx": "พวกเราร้องเพลงคริสต์มาสด้วยกัน",
+        "hint": "เพลงในวันคริสต์มาส",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "flee",
+        "th": "หลบหนี",
+        "em": "🌞",
+        "ex": "The rabbit tried to flee from the fox.",
+        "tx": "กระต่ายพยายามหนีจากสุนัขจิ้งจอก",
+        "hint": "หลบหนี",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "drag",
+        "th": "ลาก",
+        "em": "🎈",
+        "ex": "Please do not drag your bag on the floor.",
+        "tx": "กรุณาอย่าลากกระเป๋าบนพื้น",
+        "hint": "ลาก",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "tell apart",
+        "th": "แยกแยะ",
+        "em": "🏃",
+        "ex": "I can tell the twins apart by their shoes.",
+        "tx": "ฉันแยกฝาแฝดออกได้จากรองเท้าของพวกเขา",
+        "hint": "แยกแยะ",
+        "alt": [],
+        "pos": "v.",
+        "note": "ในชีทเขียน tell … apart"
+      },
+      {
+        "en": "subject",
+        "th": "หัวข้อ",
+        "em": "💛",
+        "ex": "Our science subject today is electricity.",
+        "tx": "หัวข้อวิทยาศาสตร์วันนี้คือไฟฟ้า",
+        "hint": "หัวข้อ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "influx",
+        "th": "การหลั่งไหลเข้ามา",
+        "em": "⭐",
+        "ex": "There was an influx of visitors to the zoo.",
+        "tx": "มีผู้มาเยือนสวนสัตว์หลั่งไหลเข้ามามากมาย",
+        "hint": "การหลั่งไหลเข้ามา",
+        "alt": [],
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "R2 Quest 2",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 2",
+    "emoji": "🌊",
+    "words": [
+      {
+        "en": "attack",
+        "th": "โจมตี",
+        "em": "🌟",
+        "ex": "The monster tried to attack the castle.",
+        "tx": "สัตว์ประหลาดพยายามโจมตีปราสาท",
+        "hint": "โจมตี",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "authorities",
+        "th": "เจ้าหน้าที่",
+        "em": "💬",
+        "ex": "The authorities closed the dangerous road.",
+        "tx": "เจ้าหน้าที่ปิดถนนอันตราย",
+        "hint": "เจ้าหน้าที่",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "medical",
+        "th": "ทางการแพทย์",
+        "em": "🐾",
+        "ex": "She needs medical care after the accident.",
+        "tx": "เธอต้องการการดูแลทางการแพทย์หลังอุบัติเหตุ",
+        "hint": "ทางการแพทย์",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "despite",
+        "th": "แม้ว่าจะมี",
+        "em": "🧭",
+        "ex": "We played outside despite the cold weather.",
+        "tx": "พวกเราเล่นข้างนอกแม้ว่าอากาศจะหนาว",
+        "hint": "แม้ว่าจะมี",
+        "alt": [],
+        "pos": "prep."
+      },
+      {
+        "en": "rabies",
+        "th": "โรคกลัวน้ำ",
+        "em": "🧪",
+        "ex": "A vet gives dogs vaccines against rabies.",
+        "tx": "สัตวแพทย์ฉีดวัคซีนป้องกันโรคพิษสุนัขบ้าให้สุนัข",
+        "hint": "โรคกลัวน้ำ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "approximately",
+        "th": "โดยประมาณ",
+        "em": "🎓",
+        "ex": "The trip takes approximately two hours.",
+        "tx": "การเดินทางใช้เวลาประมาณสองชั่วโมง",
+        "hint": "โดยประมาณ",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "exactly",
+        "th": "อย่างแม่นยำ",
+        "em": "🌿",
+        "ex": "Please tell me exactly what happened.",
+        "tx": "ช่วยบอกให้ฉันรู้ให้ชัดเจนว่าเกิดอะไรขึ้น",
+        "hint": "อย่างแม่นยำ",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "security",
+        "th": "ความปลอดภัย",
+        "em": "💡",
+        "ex": "The school has good security.",
+        "tx": "โรงเรียนมีระบบรักษาความปลอดภัยที่ดี",
+        "hint": "ความปลอดภัย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "sequence",
+        "th": "ลำดับ",
+        "em": "🧩",
+        "ex": "Put the pictures in the correct sequence.",
+        "tx": "เรียงรูปภาพตามลำดับที่ถูกต้อง",
+        "hint": "ลำดับ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "clue",
+        "th": "คำบอกใบ้",
+        "em": "🎯",
+        "ex": "The detective found a clue on the floor.",
+        "tx": "นักสืบพบเบาะแสบนพื้น",
+        "hint": "คำบอกใบ้",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "chronological",
+        "th": "ตามลำดับเวลา",
+        "em": "📚",
+        "ex": "Tell the story in chronological order.",
+        "tx": "เล่าเรื่องตามลำดับเวลา",
+        "hint": "ตามลำดับเวลา",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "victory",
+        "th": "ชัยชนะ",
+        "em": "🧠",
+        "ex": "Our team celebrated its victory.",
+        "tx": "ทีมของเราฉลองชัยชนะ",
+        "hint": "ชัยชนะ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "resistance",
+        "th": "การต้านทาน",
+        "em": "✨",
+        "ex": "The material has strong resistance to water.",
+        "tx": "วัสดุนี้ทนต่อน้ำได้ดี",
+        "hint": "การต้านทาน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "campaign",
+        "th": "การรณรงค์ / ยุทธการ",
+        "em": "🏆",
+        "ex": "Our class started a recycling campaign.",
+        "tx": "ห้องเรียนของเราเริ่มรณรงค์รีไซเคิล",
+        "hint": "การรณรงค์ / ยุทธการ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "starvation",
+        "th": "การอดอาหาร",
+        "em": "🚀",
+        "ex": "Starvation is a serious problem in some places.",
+        "tx": "การอดอาหารเป็นปัญหาร้ายแรงในบางพื้นที่",
+        "hint": "การอดอาหาร",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "exposure",
+        "th": "การสัมผัส",
+        "em": "🌈",
+        "ex": "Wear sunscreen to reduce exposure to sunlight.",
+        "tx": "ทาครีมกันแดดเพื่อลดการสัมผัสแสงแดด",
+        "hint": "การสัมผัส",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "occur",
+        "th": "เกิดขึ้น",
+        "em": "🔍",
+        "ex": "A rainbow may occur after rain.",
+        "tx": "สายรุ้งอาจเกิดขึ้นหลังฝนตก",
+        "hint": "เกิดขึ้น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "static electricity",
+        "th": "ไฟฟ้าสถิต",
+        "em": "🛠️",
+        "ex": "A balloon can make static electricity.",
+        "tx": "ลูกโป่งสามารถทำให้เกิดไฟฟ้าสถิต",
+        "hint": "ไฟฟ้าสถิต",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "inflate",
+        "th": "เป่าลมให้พองขึ้น",
+        "em": "🌍",
+        "ex": "Use a pump to inflate the ball.",
+        "tx": "ใช้เครื่องสูบลมเติมลมลูกบอล",
+        "hint": "เป่าลมให้พองขึ้น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "astronomer",
+        "th": "นักดาราศาสตร์",
+        "em": "🎒",
+        "ex": "An astronomer studies stars and planets.",
+        "tx": "นักดาราศาสตร์ศึกษาดวงดาวและดาวเคราะห์",
+        "hint": "นักดาราศาสตร์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "surface",
+        "th": "พื้นผิว",
+        "em": "🦋",
+        "ex": "The surface of the lake was calm.",
+        "tx": "ผิวน้ำในทะเลสาบนิ่งสงบ",
+        "hint": "พื้นผิว",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "marking",
+        "th": "รอย",
+        "em": "🌳",
+        "ex": "There was a blue marking on the map.",
+        "tx": "มีเครื่องหมายสีน้ำเงินบนแผนที่",
+        "hint": "รอย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "downpour",
+        "th": "ฝนตกหนัก",
+        "em": "🍀",
+        "ex": "A sudden downpour made us run inside.",
+        "tx": "ฝนตกหนักกะทันหันทำให้พวกเราวิ่งเข้าข้างใน",
+        "hint": "ฝนตกหนัก",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "ambulance",
+        "th": "รถพยาบาล",
+        "em": "🪄",
+        "ex": "An ambulance arrived quickly.",
+        "tx": "รถพยาบาลมาถึงอย่างรวดเร็ว",
+        "hint": "รถพยาบาล",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "horror",
+        "th": "ความตกใจกลัว",
+        "em": "⚡",
+        "ex": "The scary film filled him with horror.",
+        "tx": "หนังน่ากลัวทำให้เขาตกใจกลัว",
+        "hint": "ความตกใจกลัว",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "smash",
+        "th": "แตกกระจาย",
+        "em": "🏫",
+        "ex": "Do not smash the glass bottle.",
+        "tx": "อย่าทำขวดแก้วแตก",
+        "hint": "แตกกระจาย",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "gather",
+        "th": "รวมตัว",
+        "em": "🎨",
+        "ex": "We gather in the hall every Monday.",
+        "tx": "พวกเรามารวมตัวกันที่ห้องประชุมทุกวันจันทร์",
+        "hint": "รวมตัว",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "stretch",
+        "th": "ยืดเหยียด",
+        "em": "🧸",
+        "ex": "Stretch your arms before exercising.",
+        "tx": "ยืดแขนก่อนออกกำลังกาย",
+        "hint": "ยืดเหยียด",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "stretcher",
+        "th": "เปลหาม",
+        "em": "🗺️",
+        "ex": "The rescue team carried a stretcher.",
+        "tx": "ทีมกู้ภัยยกเปลหามมา",
+        "hint": "เปลหาม",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "rush",
+        "th": "เร่งรีบ",
+        "em": "🏃",
+        "ex": "Do not rush across the street.",
+        "tx": "อย่ารีบวิ่งข้ามถนน",
+        "hint": "รีบทำหรือรีบไป",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "rash",
+        "th": "ผื่น",
+        "em": "🌺",
+        "ex": "The doctor checked the rash on my arm.",
+        "tx": "คุณหมอตรวจผื่นที่แขนของฉัน",
+        "hint": "ผื่น",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "install",
+        "th": "ติดตั้ง",
+        "em": "🎶",
+        "ex": "Dad will install a new light.",
+        "tx": "พ่อจะติดตั้งไฟดวงใหม่",
+        "hint": "ติดตั้ง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "water supply",
+        "th": "น้ำประปา",
+        "em": "💎",
+        "ex": "The village needs a clean water supply.",
+        "tx": "หมู่บ้านต้องการน้ำประปาที่สะอาด",
+        "hint": "น้ำประปา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "traffic jam",
+        "th": "การจราจรติดขัด",
+        "em": "📖",
+        "ex": "We were late because of a traffic jam.",
+        "tx": "พวกเรามาสายเพราะรถติด",
+        "hint": "การจราจรติดขัด",
+        "alt": [
+          "congestion"
+        ],
+        "pos": "n."
+      },
+      {
+        "en": "blister",
+        "th": "ตุ่มพอง",
+        "em": "⛵",
+        "ex": "The new shoes gave me a blister.",
+        "tx": "รองเท้าใหม่ทำให้ฉันมีตุ่มพอง",
+        "hint": "ตุ่มพอง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "graze",
+        "th": "แผลถลอก",
+        "em": "🌞",
+        "ex": "I had a small graze on my elbow.",
+        "tx": "ฉันมีแผลถลอกเล็ก ๆ ที่ข้อศอก",
+        "hint": "แผลถลอก",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "index",
+        "th": "ดัชนี",
+        "em": "🎈",
+        "ex": "Use the index to find the right page.",
+        "tx": "ใช้ดัชนีเพื่อหาหน้าที่ต้องการ",
+        "hint": "ดัชนี",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "agriculture",
+        "th": "เกษตรกรรม",
+        "em": "🏃",
+        "ex": "Agriculture is important for our food.",
+        "tx": "เกษตรกรรมสำคัญต่ออาหารของเรา",
+        "hint": "เกษตรกรรม",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "government",
+        "th": "รัฐบาล",
+        "em": "💛",
+        "ex": "The government built a new bridge.",
+        "tx": "รัฐบาลสร้างสะพานใหม่",
+        "hint": "รัฐบาล",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "mine",
+        "th": "เหมืองแร่",
+        "em": "⭐",
+        "ex": "People work in the coal mine.",
+        "tx": "ผู้คนทำงานในเหมืองถ่านหิน",
+        "hint": "เหมืองแร่",
+        "alt": [],
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "R2 Quest 3",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 3",
+    "emoji": "🌌",
+    "words": [
+      {
+        "en": "come up with",
+        "th": "คิดคำตอบออก",
+        "em": "🌟",
+        "ex": "Can you come up with an answer?",
+        "tx": "เธอคิดคำตอบออกไหม",
+        "hint": "คิดคำตอบออก",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "spice",
+        "th": "เครื่องเทศ",
+        "em": "💬",
+        "ex": "Cinnamon is a sweet-smelling spice.",
+        "tx": "อบเชยเป็นเครื่องเทศที่มีกลิ่นหอม",
+        "hint": "เครื่องเทศ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "traditional",
+        "th": "ตามประเพณี",
+        "em": "🐾",
+        "ex": "We wear traditional clothes at the festival.",
+        "tx": "พวกเราใส่ชุดพื้นเมืองในงานเทศกาล",
+        "hint": "ตามประเพณี",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "content",
+        "th": "เนื้อหา",
+        "em": "🧭",
+        "ex": "The content of this book is interesting.",
+        "tx": "เนื้อหาของหนังสือเล่มนี้น่าสนใจ",
+        "hint": "เนื้อหา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "due",
+        "th": "ครบกำหนด",
+        "em": "🧪",
+        "ex": "Our homework is due on Friday.",
+        "tx": "การบ้านของเราครบกำหนดส่งวันศุกร์",
+        "hint": "ครบกำหนด",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "assignment",
+        "th": "งานที่มอบหมาย",
+        "em": "🎓",
+        "ex": "The teacher gave us a science assignment.",
+        "tx": "คุณครูมอบหมายงานวิทยาศาสตร์ให้พวกเรา",
+        "hint": "งานที่มอบหมาย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "fiction",
+        "th": "เรื่องแต่ง",
+        "em": "🌿",
+        "ex": "I enjoy reading science fiction.",
+        "tx": "ฉันชอบอ่านนิยายวิทยาศาสตร์",
+        "hint": "เรื่องแต่ง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "character",
+        "th": "ตัวละคร",
+        "em": "🙂",
+        "ex": "My favorite character is a brave rabbit.",
+        "tx": "ตัวละครที่ฉันชอบที่สุดคือกระต่ายผู้กล้าหาญ",
+        "hint": "ลักษณะนิสัยของคน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "plot",
+        "th": "โครงเรื่อง",
+        "em": "🧩",
+        "ex": "The plot of the story surprised me.",
+        "tx": "โครงเรื่องทำให้ฉันประหลาดใจ",
+        "hint": "โครงเรื่อง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "poetry",
+        "th": "กวีนิพนธ์",
+        "em": "🎯",
+        "ex": "We read poetry in English class.",
+        "tx": "พวกเราอ่านบทกวีในวิชาภาษาอังกฤษ",
+        "hint": "กวีนิพนธ์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "author",
+        "th": "ผู้แต่ง",
+        "em": "📚",
+        "ex": "The author wrote a book about animals.",
+        "tx": "นักเขียนแต่งหนังสือเกี่ยวกับสัตว์",
+        "hint": "ผู้แต่ง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "instant",
+        "th": "ทันที",
+        "em": "🧠",
+        "ex": "Instant noodles are quick to cook.",
+        "tx": "บะหมี่กึ่งสำเร็จรูปทำอาหารได้รวดเร็ว",
+        "hint": "ทันที",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "along with",
+        "th": "พร้อมด้วย",
+        "em": "✨",
+        "ex": "I went to the zoo along with my friends.",
+        "tx": "ฉันไปสวนสัตว์พร้อมกับเพื่อน ๆ",
+        "hint": "พร้อมด้วย",
+        "alt": [],
+        "pos": "prep."
+      },
+      {
+        "en": "beardless",
+        "th": "ไม่มีเครา",
+        "em": "🏆",
+        "ex": "My grandfather is beardless.",
+        "tx": "คุณปู่ของฉันไม่มีเครา",
+        "hint": "ไม่มีเครา",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "civil servant",
+        "th": "ข้าราชการ",
+        "em": "🚀",
+        "ex": "My aunt is a civil servant.",
+        "tx": "คุณป้าของฉันเป็นข้าราชการ",
+        "hint": "ข้าราชการ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "rebel",
+        "th": "กบฏ",
+        "em": "🌈",
+        "ex": "The rebel refused to follow the king.",
+        "tx": "กบฏไม่ยอมทำตามกษัตริย์",
+        "hint": "กบฏ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "according to",
+        "th": "เป็นไปตาม",
+        "em": "📖",
+        "ex": "According to the map, the park is nearby.",
+        "tx": "ตามแผนที่สวนสาธารณะอยู่ใกล้ ๆ",
+        "hint": "อ้างอิงจากข้อมูลหรือคำบอกเล่า",
+        "alt": [],
+        "pos": "prep."
+      },
+      {
+        "en": "journalist",
+        "th": "นักข่าว",
+        "em": "🛠️",
+        "ex": "A journalist asked the player a question.",
+        "tx": "นักข่าวถามคำถามนักกีฬา",
+        "hint": "นักข่าว",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "professor",
+        "th": "ศาสตราจารย์",
+        "em": "🌍",
+        "ex": "The professor teaches at a university.",
+        "tx": "ศาสตราจารย์สอนอยู่ที่มหาวิทยาลัย",
+        "hint": "ศาสตราจารย์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "strict",
+        "th": "เข้มงวด",
+        "em": "🎒",
+        "ex": "Our teacher is strict but kind.",
+        "tx": "คุณครูของเราเข้มงวดแต่ใจดี",
+        "hint": "เข้มงวด",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "movement",
+        "th": "การเคลื่อนไหว",
+        "em": "🦋",
+        "ex": "The movement of the clouds was slow.",
+        "tx": "การเคลื่อนที่ของเมฆช้ามาก",
+        "hint": "การเคลื่อนไหว",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "administrator",
+        "th": "ผู้บริหาร",
+        "em": "🌳",
+        "ex": "The administrator welcomed the new students.",
+        "tx": "ผู้บริหารต้อนรับนักเรียนใหม่",
+        "hint": "ผู้บริหาร",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "aggressive",
+        "th": "ก้าวร้าว",
+        "em": "🍀",
+        "ex": "The dog became aggressive when frightened.",
+        "tx": "สุนัขก้าวร้าวเมื่อกลัว",
+        "hint": "ก้าวร้าว",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "driver's license",
+        "th": "ใบขับขี่",
+        "em": "🪄",
+        "ex": "My dad has a driver's license.",
+        "tx": "พ่อของฉันมีใบขับขี่",
+        "hint": "ใบขับขี่",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "babysitter",
+        "th": "พี่เลี้ยงเด็ก",
+        "em": "⚡",
+        "ex": "The babysitter read a story to the child.",
+        "tx": "พี่เลี้ยงเด็กอ่านนิทานให้เด็กฟัง",
+        "hint": "พี่เลี้ยงเด็ก",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "take advantage of",
+        "th": "เอาเปรียบ",
+        "em": "🏫",
+        "ex": "Do not take advantage of a smaller child.",
+        "tx": "อย่าเอาเปรียบเด็กตัวเล็กกว่า",
+        "hint": "เอาเปรียบ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "prevent",
+        "th": "ป้องกันไม่ให้เกิดขึ้น",
+        "em": "🎨",
+        "ex": "A helmet can prevent a head injury.",
+        "tx": "หมวกกันน็อกช่วยป้องกันการบาดเจ็บที่ศีรษะ",
+        "hint": "ป้องกันไม่ให้เกิดขึ้น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "seem",
+        "th": "ดูเหมือนว่า",
+        "em": "🧸",
+        "ex": "You seem happy today.",
+        "tx": "วันนี้เธอดูมีความสุข",
+        "hint": "ดูเหมือนว่า",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "ideal",
+        "th": "ในอุดมคติ",
+        "em": "🗺️",
+        "ex": "The ideal place to study is quiet.",
+        "tx": "สถานที่เรียนในอุดมคติคือที่เงียบสงบ",
+        "hint": "ในอุดมคติ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "adventurous",
+        "th": "ชอบผจญภัย",
+        "em": "🪁",
+        "ex": "My adventurous friend loves hiking.",
+        "tx": "เพื่อนที่ชอบผจญภัยของฉันรักการเดินป่า",
+        "hint": "ชอบผจญภัย",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "researcher",
+        "th": "นักวิจัย",
+        "em": "🌺",
+        "ex": "A researcher studies plants in the forest.",
+        "tx": "นักวิจัยศึกษาพืชในป่า",
+        "hint": "นักวิจัย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "certain",
+        "th": "บาง (สิ่ง / คน)",
+        "em": "🎶",
+        "ex": "Certain birds fly south in winter.",
+        "tx": "นกบางชนิดบินลงใต้ในฤดูหนาว",
+        "hint": "บาง (สิ่ง / คน)",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "for certain",
+        "th": "อย่างแน่นอน",
+        "em": "💎",
+        "ex": "I know for certain that two plus two is four.",
+        "tx": "ฉันรู้แน่นอนว่าสองบวกสองเท่ากับสี่",
+        "hint": "อย่างแน่นอน",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "mood",
+        "th": "อารมณ์",
+        "em": "📖",
+        "ex": "Music can change my mood.",
+        "tx": "ดนตรีเปลี่ยนอารมณ์ของฉันได้",
+        "hint": "อารมณ์",
+        "alt": [
+          "emotion"
+        ],
+        "pos": "n."
+      },
+      {
+        "en": "terminal",
+        "th": "อาคารผู้โดยสาร",
+        "em": "⛵",
+        "ex": "We waited at the airport terminal.",
+        "tx": "พวกเรารอที่อาคารผู้โดยสารสนามบิน",
+        "hint": "อาคารผู้โดยสาร",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "condition",
+        "th": "สภาพ, เงื่อนไข",
+        "em": "🌞",
+        "ex": "The bicycle is in good condition.",
+        "tx": "จักรยานอยู่ในสภาพดี",
+        "hint": "สภาพ, เงื่อนไข",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "practical joke",
+        "th": "การอำ",
+        "em": "🎈",
+        "ex": "The funny note was a practical joke.",
+        "tx": "ข้อความขำ ๆ นั้นเป็นการอำเล่น",
+        "hint": "การอำ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "threaten",
+        "th": "ข่มขู่คุกคาม",
+        "em": "🏃",
+        "ex": "The dark clouds threaten a storm.",
+        "tx": "เมฆดำเป็นสัญญาณคุกคามว่าจะมีพายุ",
+        "hint": "ข่มขู่คุกคาม",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "unless",
+        "th": "เว้นเสียแต่ว่า",
+        "em": "💛",
+        "ex": "You cannot join unless you have a ticket.",
+        "tx": "เธอเข้าร่วมไม่ได้เว้นแต่มีบัตร",
+        "hint": "เว้นเสียแต่ว่า",
+        "alt": [],
+        "pos": "conj."
+      },
+      {
+        "en": "hare",
+        "th": "กระต่ายป่า",
+        "em": "⭐",
+        "ex": "A hare runs very fast.",
+        "tx": "กระต่ายป่าวิ่งได้เร็วมาก",
+        "hint": "กระต่ายป่า",
+        "alt": [],
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "R2 Quest 4",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 4",
+    "emoji": "🪨",
+    "words": [
+      {
+        "en": "fierce",
+        "th": "ดุร้าย",
+        "em": "🌟",
+        "ex": "The fierce lion roared loudly.",
+        "tx": "สิงโตดุร้ายคำรามเสียงดัง",
+        "hint": "ดุร้าย",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "chase",
+        "th": "ไล่ตาม",
+        "em": "💬",
+        "ex": "The dog tried to chase the ball.",
+        "tx": "สุนัขพยายามวิ่งไล่ลูกบอล",
+        "hint": "ไล่ตาม",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "well",
+        "th": "บ่อน้ำ",
+        "em": "🐾",
+        "ex": "We got water from the old well.",
+        "tx": "พวกเราตักน้ำจากบ่อน้ำเก่า",
+        "hint": "บ่อน้ำ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "echo",
+        "th": "เสียงสะท้อน",
+        "em": "🧭",
+        "ex": "I heard an echo in the cave.",
+        "tx": "ฉันได้ยินเสียงสะท้อนในถ้ำ",
+        "hint": "เสียงสะท้อน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "den",
+        "th": "ถ้ำสัตว์ป่า",
+        "em": "🧪",
+        "ex": "The fox hid inside its den.",
+        "tx": "สุนัขจิ้งจอกซ่อนตัวในถ้ำของมัน",
+        "hint": "ถ้ำสัตว์ป่า",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "mistake",
+        "th": "เข้าใจผิด",
+        "em": "🎓",
+        "ex": "I mistook his bag for mine.",
+        "tx": "ฉันเข้าใจผิดว่ากระเป๋าของเขาเป็นของฉัน",
+        "hint": "เข้าใจผิด",
+        "alt": [
+          "mistook"
+        ],
+        "pos": "v.",
+        "note": "รูปอดีต mistook"
+      },
+      {
+        "en": "draw lots",
+        "th": "จับฉลาก",
+        "em": "🌿",
+        "ex": "We will draw lots to choose a leader.",
+        "tx": "พวกเราจะจับฉลากเลือกหัวหน้า",
+        "hint": "จับฉลาก",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "furious",
+        "th": "โกรธเกรี้ยว",
+        "em": "💡",
+        "ex": "My brother was furious when he lost his toy.",
+        "tx": "พี่ชายโกรธมากเมื่อทำของเล่นหาย",
+        "hint": "โกรธเกรี้ยว",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "vegetarian",
+        "th": "มังสวิรัติ",
+        "em": "🧩",
+        "ex": "My vegetarian friend eats no meat.",
+        "tx": "เพื่อนมังสวิรัติของฉันไม่กินเนื้อสัตว์",
+        "hint": "มังสวิรัติ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "appetizer",
+        "th": "อาหารเรียกน้ำย่อย",
+        "em": "🎯",
+        "ex": "Soup can be an appetizer.",
+        "tx": "ซุปเป็นอาหารเรียกน้ำย่อยได้",
+        "hint": "อาหารเรียกน้ำย่อย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "appendix",
+        "th": "ภาคผนวก",
+        "em": "📚",
+        "ex": "The appendix is at the back of the book.",
+        "tx": "ภาคผนวกอยู่ท้ายหนังสือ",
+        "hint": "ภาคผนวก",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "workout",
+        "th": "การออกกำลังกาย",
+        "em": "🧠",
+        "ex": "We do a short workout every morning.",
+        "tx": "พวกเราออกกำลังกายสั้น ๆ ทุกเช้า",
+        "hint": "การออกกำลังกาย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "extreme",
+        "th": "สุดขั้ว",
+        "em": "✨",
+        "ex": "The desert has extreme temperatures.",
+        "tx": "ทะเลทรายมีอุณหภูมิสุดขั้ว",
+        "hint": "สุดขั้ว",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "structure",
+        "th": "โครงสร้าง",
+        "em": "🏆",
+        "ex": "The bridge has a strong structure.",
+        "tx": "สะพานมีโครงสร้างแข็งแรง",
+        "hint": "โครงสร้าง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "apply",
+        "th": "ทา",
+        "em": "🚀",
+        "ex": "Apply sunscreen before going outside.",
+        "tx": "ทาครีมกันแดดก่อนออกไปข้างนอก",
+        "hint": "ทา",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "polish",
+        "th": "ขัดเงา / น้ำยาขัด",
+        "em": "🌈",
+        "ex": "Please polish your shoes.",
+        "tx": "กรุณาขัดรองเท้าของเธอ",
+        "hint": "ขัดเงา / น้ำยาขัด",
+        "alt": [],
+        "pos": "v.,n."
+      },
+      {
+        "en": "tin",
+        "th": "กระปุก, ดีบุก",
+        "em": "🔍",
+        "ex": "The biscuits come in a small tin.",
+        "tx": "ขนมบิสกิตอยู่ในกระปุกดีบุกใบเล็ก",
+        "hint": "กระปุก, ดีบุก",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "Buddha",
+        "th": "พระพุทธเจ้า",
+        "em": "🛠️",
+        "ex": "We learned about the Buddha in class.",
+        "tx": "พวกเราเรียนเรื่องพระพุทธเจ้าในห้องเรียน",
+        "hint": "พระพุทธเจ้า",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "Buddhist",
+        "th": "พุทธศาสนิกชน",
+        "em": "🌍",
+        "ex": "A Buddhist may visit a temple.",
+        "tx": "ชาวพุทธอาจไปวัด",
+        "hint": "พุทธศาสนิกชน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "Buddhism",
+        "th": "พุทธศาสนา",
+        "em": "🎒",
+        "ex": "Buddhism teaches kindness.",
+        "tx": "ศาสนาพุทธสอนให้มีเมตตา",
+        "hint": "พุทธศาสนา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "universal",
+        "th": "สากล",
+        "em": "🦋",
+        "ex": "Music is a universal language.",
+        "tx": "ดนตรีเป็นภาษาสากล",
+        "hint": "สากล",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "monarch",
+        "th": "กษัตริย์",
+        "em": "🌳",
+        "ex": "The monarch visited the village.",
+        "tx": "กษัตริย์เสด็จเยือนหมู่บ้าน",
+        "hint": "กษัตริย์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "meditation",
+        "th": "การทำสมาธิ",
+        "em": "🍀",
+        "ex": "Meditation can help us feel calm.",
+        "tx": "การทำสมาธิช่วยให้เรารู้สึกสงบ",
+        "hint": "การทำสมาธิ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "attain",
+        "th": "บรรลุ",
+        "em": "🪄",
+        "ex": "She worked hard to attain her goal.",
+        "tx": "เธอทำงานหนักเพื่อบรรลุเป้าหมาย",
+        "hint": "บรรลุ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "enlightenment",
+        "th": "การตรัสรู้",
+        "em": "⚡",
+        "ex": "The story talks about enlightenment.",
+        "tx": "เรื่องเล่ากล่าวถึงการตรัสรู้",
+        "hint": "การตรัสรู้",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "establish",
+        "th": "ก่อตั้ง",
+        "em": "🏫",
+        "ex": "They want to establish a new library.",
+        "tx": "พวกเขาต้องการก่อตั้งห้องสมุดใหม่",
+        "hint": "ก่อตั้ง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "spiritual",
+        "th": "ทางจิตวิญญาณ",
+        "em": "🎨",
+        "ex": "He enjoys spiritual stories.",
+        "tx": "เขาชอบเรื่องราวทางจิตวิญญาณ",
+        "hint": "ทางจิตวิญญาณ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "spread",
+        "th": "เผยแพร่",
+        "em": "🧸",
+        "ex": "The teacher will spread the good news.",
+        "tx": "คุณครูจะเผยแพร่ข่าวดี",
+        "hint": "เผยแพร่",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "class",
+        "th": "ชนชั้น",
+        "em": "🗺️",
+        "ex": "We discussed social class in history.",
+        "tx": "พวกเราพูดถึงชนชั้นทางสังคมในวิชาประวัติศาสตร์",
+        "hint": "ชนชั้น",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "straight",
+        "th": "ตรง",
+        "em": "🪁",
+        "ex": "Draw a straight line with a ruler.",
+        "tx": "ใช้ไม้บรรทัดลากเส้นตรง",
+        "hint": "ตรง",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "as soon as",
+        "th": "ทันทีที่",
+        "em": "🌺",
+        "ex": "Call me as soon as you arrive.",
+        "tx": "โทรหาฉันทันทีที่เธอมาถึง",
+        "hint": "ทันทีที่",
+        "alt": [],
+        "pos": "conj."
+      },
+      {
+        "en": "fall apart",
+        "th": "พัง, แตกจากกัน",
+        "em": "🎶",
+        "ex": "The old toy began to fall apart.",
+        "tx": "ของเล่นเก่าเริ่มพัง",
+        "hint": "พัง, แตกจากกัน",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "fast",
+        "th": "แน่น",
+        "em": "💎",
+        "ex": "Hold fast to the rope.",
+        "tx": "จับเชือกให้แน่น",
+        "hint": "แน่น",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "barren",
+        "th": "เพาะปลูกไม่ได้",
+        "em": "📖",
+        "ex": "Very little grows in barren soil.",
+        "tx": "แทบไม่มีอะไรเติบโตในดินที่เพาะปลูกไม่ได้",
+        "hint": "เพาะปลูกไม่ได้",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "fruitful",
+        "th": "ได้ผลดี",
+        "em": "⛵",
+        "ex": "Our teamwork led to a fruitful result.",
+        "tx": "การทำงานร่วมกันของพวกเราได้ผลดี",
+        "hint": "ได้ผลดี",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "remote",
+        "th": "ห่างไกล",
+        "em": "🌞",
+        "ex": "They live in a remote village.",
+        "tx": "พวกเขาอาศัยอยู่ในหมู่บ้านห่างไกล",
+        "hint": "ห่างไกล",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "Hispanic",
+        "th": "เกี่ยวกับชาวสเปน",
+        "em": "🎈",
+        "ex": "We learned about Hispanic culture.",
+        "tx": "พวกเราเรียนรู้เกี่ยวกับวัฒนธรรมของชาวสเปนและละตินอเมริกา",
+        "hint": "เกี่ยวกับชาวสเปน",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "household",
+        "th": "ครัวเรือน",
+        "em": "🏃",
+        "ex": "Every household needs clean water.",
+        "tx": "ทุกครัวเรือนต้องการน้ำสะอาด",
+        "hint": "ครัวเรือน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "exceed",
+        "th": "เกิน",
+        "em": "💛",
+        "ex": "Do not exceed the speed limit.",
+        "tx": "อย่าขับรถเกินความเร็วที่กำหนด",
+        "hint": "เกิน",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "racial",
+        "th": "ทางเชื้อชาติ",
+        "em": "⭐",
+        "ex": "We should respect people of every racial background.",
+        "tx": "เราควรเคารพผู้คนจากทุกเชื้อชาติ",
+        "hint": "ทางเชื้อชาติ",
+        "alt": [],
+        "pos": "adj."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "R2 Quest 5",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 5",
+    "emoji": "🔥",
+    "words": [
+      {
+        "en": "category",
+        "th": "ประเภท",
+        "em": "🗃️",
+        "ex": "Put the animals into each category.",
+        "tx": "จัดสัตว์ลงในแต่ละประเภท",
+        "hint": "หมวดหมู่ของสิ่งต่าง ๆ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "table",
+        "th": "ตาราง",
+        "em": "💬",
+        "ex": "Write your answers in the table.",
+        "tx": "เขียนคำตอบลงในตาราง",
+        "hint": "ตาราง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "proportion",
+        "th": "สัดส่วน",
+        "em": "🐾",
+        "ex": "The proportion of blue marbles is one half.",
+        "tx": "สัดส่วนลูกแก้วสีน้ำเงินคือหนึ่งส่วนสอง",
+        "hint": "สัดส่วน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "outgoing",
+        "th": "ชอบเข้าสังคม",
+        "em": "🧭",
+        "ex": "My outgoing friend loves meeting people.",
+        "tx": "เพื่อนที่ชอบเข้าสังคมของฉันชอบพบผู้คน",
+        "hint": "ชอบเข้าสังคม",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "mean",
+        "th": "ใจแคบ",
+        "em": "🧪",
+        "ex": "It is mean to laugh at others.",
+        "tx": "การหัวเราะเยาะคนอื่นเป็นเรื่องใจร้าย",
+        "hint": "ใจแคบ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "population",
+        "th": "ประชากร",
+        "em": "🎓",
+        "ex": "The population of our town is growing.",
+        "tx": "ประชากรในเมืองของเราเพิ่มขึ้น",
+        "hint": "ประชากร",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "decrease",
+        "th": "ลดลง",
+        "em": "📉",
+        "ex": "The noise will decrease when the rain stops.",
+        "tx": "เสียงดังจะลดลงเมื่อฝนหยุด",
+        "hint": "น้อยลง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "decade",
+        "th": "ทศวรรษ",
+        "em": "💡",
+        "ex": "A decade is ten years.",
+        "tx": "หนึ่งทศวรรษคือสิบปี",
+        "hint": "ทศวรรษ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "foundation",
+        "th": "มูลนิธิ",
+        "em": "🧩",
+        "ex": "The foundation helps children read books.",
+        "tx": "มูลนิธิช่วยให้เด็กอ่านหนังสือ",
+        "hint": "มูลนิธิ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "launch",
+        "th": "เริ่มทำโครงการ",
+        "em": "🎯",
+        "ex": "Our school will launch a reading project.",
+        "tx": "โรงเรียนจะเริ่มโครงการอ่านหนังสือ",
+        "hint": "เริ่มทำโครงการ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "aim",
+        "th": "มีเป้าหมาย",
+        "em": "📚",
+        "ex": "I aim to read one book every month.",
+        "tx": "ฉันตั้งเป้าจะอ่านหนังสือเดือนละหนึ่งเล่ม",
+        "hint": "มีเป้าหมาย",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "rehabilitate",
+        "th": "ฟื้นฟู",
+        "em": "🧠",
+        "ex": "The team will rehabilitate the injured bird.",
+        "tx": "ทีมงานจะช่วยฟื้นฟูนกที่บาดเจ็บ",
+        "hint": "ฟื้นฟู",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "identify",
+        "th": "ระบุ",
+        "em": "✨",
+        "ex": "Can you identify this insect?",
+        "tx": "เธอระบุชนิดแมลงตัวนี้ได้ไหม",
+        "hint": "ระบุ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "suitable",
+        "th": "เหมาะสม",
+        "em": "🏆",
+        "ex": "This helmet is suitable for cycling.",
+        "tx": "หมวกกันน็อกนี้เหมาะกับการปั่นจักรยาน",
+        "hint": "เหมาะสม",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "float",
+        "th": "ลอยน้ำ",
+        "em": "🚀",
+        "ex": "A leaf can float on water.",
+        "tx": "ใบไม้ลอยบนผิวน้ำได้",
+        "hint": "ลอยน้ำ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "fairly",
+        "th": "ค่อนข้าง",
+        "em": "🌈",
+        "ex": "This maths puzzle is fairly easy.",
+        "tx": "โจทย์คณิตศาสตร์ข้อนี้ค่อนข้างง่าย",
+        "hint": "ค่อนข้าง",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "itinerary",
+        "th": "แผนการเดินทาง",
+        "em": "🔍",
+        "ex": "Our itinerary includes a museum visit.",
+        "tx": "แผนการเดินทางของเรารวมการไปพิพิธภัณฑ์",
+        "hint": "แผนการเดินทาง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "fascinating",
+        "th": "น่าหลงใหล",
+        "em": "🛠️",
+        "ex": "The story about space was fascinating.",
+        "tx": "เรื่องเกี่ยวกับอวกาศน่าหลงใหลมาก",
+        "hint": "น่าหลงใหล",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "vendor",
+        "th": "ผู้ค้า",
+        "em": "🧺",
+        "ex": "A fruit vendor sells oranges.",
+        "tx": "พ่อค้าผลไม้ขายส้ม",
+        "hint": "คนที่ขายของ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "paddle",
+        "th": "ไม้พาย / พายเรือ",
+        "em": "🎒",
+        "ex": "We use a paddle to move the canoe.",
+        "tx": "พวกเราใช้ไม้พายพายเรือแคนู",
+        "hint": "ไม้พาย / พายเรือ",
+        "alt": [],
+        "pos": "n.,v."
+      },
+      {
+        "en": "handicraft",
+        "th": "งานหัตถกรรม",
+        "em": "🦋",
+        "ex": "She made a handicraft from paper.",
+        "tx": "เธอทำงานหัตถกรรมจากกระดาษ",
+        "hint": "งานหัตถกรรม",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "device",
+        "th": "อุปกรณ์",
+        "em": "🌳",
+        "ex": "A tablet is a useful device.",
+        "tx": "แท็บเล็ตเป็นอุปกรณ์ที่มีประโยชน์",
+        "hint": "อุปกรณ์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "powerful",
+        "th": "ทรงพลัง",
+        "em": "🍀",
+        "ex": "The powerful wind shook the trees.",
+        "tx": "ลมแรงทำให้ต้นไม้สั่น",
+        "hint": "ทรงพลัง",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "company",
+        "th": "บริษัท",
+        "em": "🪄",
+        "ex": "My aunt works at a computer company.",
+        "tx": "ป้าของฉันทำงานที่บริษัทคอมพิวเตอร์",
+        "hint": "บริษัท",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "instead of",
+        "th": "แทนที่จะ",
+        "em": "⚡",
+        "ex": "We walked instead of taking the bus.",
+        "tx": "พวกเราเดินแทนที่จะขึ้นรถเมล์",
+        "hint": "แทนที่จะ",
+        "alt": [],
+        "pos": "prep."
+      },
+      {
+        "en": "inference",
+        "th": "การคาดคะเน",
+        "em": "🏫",
+        "ex": "Make an inference from the clues.",
+        "tx": "ใช้เบาะแสคาดคะเนคำตอบ",
+        "hint": "การคาดคะเน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "ruin",
+        "th": "ทำลาย",
+        "em": "🎨",
+        "ex": "Do not ruin your friend's drawing.",
+        "tx": "อย่าทำภาพวาดของเพื่อนเสียหาย",
+        "hint": "ทำลาย",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "wipe",
+        "th": "เช็ด",
+        "em": "🧸",
+        "ex": "Wipe the table after lunch.",
+        "tx": "เช็ดโต๊ะหลังอาหารกลางวัน",
+        "hint": "เช็ด",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "feel sick",
+        "th": "คลื่นไส้",
+        "em": "🗺️",
+        "ex": "I feel sick after riding the boat.",
+        "tx": "ฉันรู้สึกคลื่นไส้หลังนั่งเรือ",
+        "hint": "คลื่นไส้",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "lump",
+        "th": "ก้อน",
+        "em": "🪁",
+        "ex": "I found a lump of clay.",
+        "tx": "ฉันเจอก้อนดินเหนียว",
+        "hint": "ก้อน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "cancer",
+        "th": "มะเร็ง",
+        "em": "🌺",
+        "ex": "Doctors help people with cancer.",
+        "tx": "หมอช่วยดูแลผู้ป่วยมะเร็ง",
+        "hint": "มะเร็ง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "collision",
+        "th": "การชน",
+        "em": "🎶",
+        "ex": "The collision damaged both bicycles.",
+        "tx": "การชนทำให้จักรยานทั้งสองคันเสียหาย",
+        "hint": "การชน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "tuck",
+        "th": "เหน็บผ้า",
+        "em": "💎",
+        "ex": "Tuck the blanket around the baby.",
+        "tx": "เหน็บผ้าห่มรอบตัวทารก",
+        "hint": "เหน็บผ้า",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "beneath",
+        "th": "ข้างใต้",
+        "em": "⬇️",
+        "ex": "The cat hid beneath the chair.",
+        "tx": "แมวซ่อนอยู่ใต้เก้าอี้",
+        "hint": "อยู่ต่ำกว่าสิ่งอื่น",
+        "alt": [],
+        "pos": "prep."
+      },
+      {
+        "en": "organizer",
+        "th": "ผู้จัดงาน",
+        "em": "⛵",
+        "ex": "The organizer planned the school fair.",
+        "tx": "ผู้จัดงานวางแผนงานแฟร์ของโรงเรียน",
+        "hint": "ผู้จัดงาน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "sack",
+        "th": "ถุงกระสอบ",
+        "em": "🌞",
+        "ex": "He carried rice in a sack.",
+        "tx": "เขาขนข้าวสารในถุงกระสอบ",
+        "hint": "ถุงกระสอบ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "headquarters",
+        "th": "สำนักงานใหญ่",
+        "em": "🎈",
+        "ex": "The company's headquarters are in Bangkok.",
+        "tx": "สำนักงานใหญ่ของบริษัทอยู่ในกรุงเทพฯ",
+        "hint": "สำนักงานใหญ่",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "employ",
+        "th": "ว่าจ้าง",
+        "em": "🏃",
+        "ex": "The shop wants to employ more people.",
+        "tx": "ร้านค้าต้องการจ้างคนเพิ่ม",
+        "hint": "ว่าจ้าง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "national",
+        "th": "แห่งชาติ",
+        "em": "💛",
+        "ex": "We sang the national anthem at school.",
+        "tx": "พวกเราร้องเพลงชาติที่โรงเรียน",
+        "hint": "แห่งชาติ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "international",
+        "th": "ระหว่างประเทศ",
+        "em": "⭐",
+        "ex": "Our class joined an international contest.",
+        "tx": "ห้องเรียนของเราเข้าร่วมการแข่งขันระดับนานาชาติ",
+        "hint": "ระหว่างประเทศ",
+        "alt": [],
+        "pos": "adj."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "R2 Quest 6",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 6",
+    "emoji": "⚡",
+    "words": [
+      {
+        "en": "submit",
+        "th": "ส่งผลงาน",
+        "em": "🌟",
+        "ex": "Submit your homework before Friday.",
+        "tx": "ส่งการบ้านก่อนวันศุกร์",
+        "hint": "ส่งผลงาน",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "caption",
+        "th": "คำบรรยายภาพ",
+        "em": "💬",
+        "ex": "Write a caption under the photo.",
+        "tx": "เขียนคำบรรยายใต้รูปภาพ",
+        "hint": "คำบรรยายภาพ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "investment",
+        "th": "การลงทุน",
+        "em": "🐾",
+        "ex": "Reading is an investment in your future.",
+        "tx": "การอ่านคือการลงทุนเพื่ออนาคต",
+        "hint": "การลงทุน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "schedule",
+        "th": "กำหนดการ",
+        "em": "🧭",
+        "ex": "Check your schedule before class.",
+        "tx": "ตรวจตารางเวลาก่อนเข้าเรียน",
+        "hint": "กำหนดการ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "democracy",
+        "th": "ประชาธิปไตย",
+        "em": "🧪",
+        "ex": "Democracy lets people choose their leaders.",
+        "tx": "ประชาธิปไตยให้ประชาชนเลือกผู้นำ",
+        "hint": "ประชาธิปไตย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "generation",
+        "th": "รุ่น",
+        "em": "🎓",
+        "ex": "My grandparents are from an older generation.",
+        "tx": "ปู่ย่าตายายของฉันเป็นคนรุ่นก่อน",
+        "hint": "รุ่น",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "parliament",
+        "th": "รัฐสภา",
+        "em": "🌿",
+        "ex": "The parliament makes laws.",
+        "tx": "รัฐสภาออกกฎหมาย",
+        "hint": "รัฐสภา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "complain",
+        "th": "บ่น",
+        "em": "😣",
+        "ex": "Please do not complain about every task.",
+        "tx": "กรุณาอย่าบ่นทุกงานที่ได้รับ",
+        "hint": "พูดไม่พอใจหรือบ่น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "poverty",
+        "th": "ความยากจน",
+        "em": "🧩",
+        "ex": "The charity helps families living in poverty.",
+        "tx": "องค์กรการกุศลช่วยครอบครัวที่ยากจน",
+        "hint": "ความยากจน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "since then",
+        "th": "นับแต่นั้นมา",
+        "em": "🎯",
+        "ex": "We moved here in 2020 and have lived here since then.",
+        "tx": "พวกเราย้ายมาที่นี่ปี 2020 และอยู่ที่นี่นับแต่นั้นมา",
+        "hint": "นับแต่นั้นมา",
+        "alt": [],
+        "pos": "-"
+      },
+      {
+        "en": "jail",
+        "th": "คุก",
+        "em": "📚",
+        "ex": "The thief was sent to jail.",
+        "tx": "ขโมยถูกส่งเข้าคุก",
+        "hint": "คุก",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "now and then",
+        "th": "บางครั้งบางคราว",
+        "em": "🧠",
+        "ex": "Now and then, we visit our cousins.",
+        "tx": "บางครั้งพวกเราไปเยี่ยมลูกพี่ลูกน้อง",
+        "hint": "บางครั้งบางคราว",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "glove",
+        "th": "ถุงมือ",
+        "em": "✨",
+        "ex": "Wear a glove to protect your hand.",
+        "tx": "สวมถุงมือเพื่อป้องกันมือ",
+        "hint": "ถุงมือ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "belief",
+        "th": "ความเชื่อ",
+        "em": "🏆",
+        "ex": "She has a strong belief in kindness.",
+        "tx": "เธอเชื่อมั่นในความเมตตา",
+        "hint": "ความเชื่อ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "believe",
+        "th": "เชื่อ",
+        "em": "🚀",
+        "ex": "I believe you can solve this puzzle.",
+        "tx": "ฉันเชื่อว่าเธอแก้ปริศนานี้ได้",
+        "hint": "เชื่อ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "preview",
+        "th": "การดูก่อน, รอบปฐมทัศน์",
+        "em": "🌈",
+        "ex": "We watched a preview of the new movie.",
+        "tx": "พวกเราดูตัวอย่างภาพยนตร์เรื่องใหม่",
+        "hint": "การดูก่อน, รอบปฐมทัศน์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "rely on",
+        "th": "พึ่งพา",
+        "em": "🔍",
+        "ex": "I can rely on my best friend.",
+        "tx": "ฉันพึ่งพาเพื่อนสนิทได้",
+        "hint": "พึ่งพา",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "collection",
+        "th": "การรวบรวม",
+        "em": "🛠️",
+        "ex": "He has a collection of model cars.",
+        "tx": "เขามีคอลเลกชันรถจำลอง",
+        "hint": "การรวบรวม",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "kit",
+        "th": "ชุดอุปกรณ์",
+        "em": "🌍",
+        "ex": "The first-aid kit is in the cupboard.",
+        "tx": "ชุดปฐมพยาบาลอยู่ในตู้",
+        "hint": "ชุดอุปกรณ์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "form",
+        "th": "ก่อตัว",
+        "em": "🎒",
+        "ex": "Clouds form when water vapor cools.",
+        "tx": "เมฆก่อตัวเมื่อไอน้ำเย็นลง",
+        "hint": "ก่อตัว",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "description",
+        "th": "การบรรยาย",
+        "em": "🦋",
+        "ex": "Read the description before buying the book.",
+        "tx": "อ่านคำบรรยายก่อนซื้อหนังสือ",
+        "hint": "การบรรยาย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "paradise",
+        "th": "สรวงสวรรค์",
+        "em": "🌳",
+        "ex": "The island looked like a paradise.",
+        "tx": "เกาะนี้ดูเหมือนสวรรค์",
+        "hint": "สรวงสวรรค์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "numerous",
+        "th": "มากมาย",
+        "em": "🍀",
+        "ex": "Numerous stars shone in the sky.",
+        "tx": "ดวงดาวมากมายส่องแสงบนท้องฟ้า",
+        "hint": "มากมาย",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "disaster",
+        "th": "ภัยพิบัติ",
+        "em": "🪄",
+        "ex": "The flood was a natural disaster.",
+        "tx": "น้ำท่วมเป็นภัยพิบัติทางธรรมชาติ",
+        "hint": "ภัยพิบัติ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "violent",
+        "th": "รุนแรง",
+        "em": "⚡",
+        "ex": "A violent storm hit the coast.",
+        "tx": "พายุรุนแรงพัดถล่มชายฝั่ง",
+        "hint": "รุนแรง",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "planet",
+        "th": "ดาวเคราะห์",
+        "em": "🏫",
+        "ex": "Earth is a planet in our solar system.",
+        "tx": "โลกเป็นดาวเคราะห์ในระบบสุริยะ",
+        "hint": "ดาวเคราะห์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "reality",
+        "th": "ความจริง",
+        "em": "🎨",
+        "ex": "The story is based on reality.",
+        "tx": "เรื่องนี้อิงจากความจริง",
+        "hint": "ความจริง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "grasp",
+        "th": "การหยิบจับ",
+        "em": "🧸",
+        "ex": "The baby has a firm grasp on my finger.",
+        "tx": "ทารกกำนิ้วของฉันแน่น",
+        "hint": "การหยิบจับ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "purpose",
+        "th": "จุดประสงค์",
+        "em": "🗺️",
+        "ex": "The purpose of this game is to learn English.",
+        "tx": "จุดประสงค์ของเกมนี้คือเรียนภาษาอังกฤษ",
+        "hint": "จุดประสงค์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "introductory",
+        "th": "เบื้องต้น, แนะนำ",
+        "em": "🪁",
+        "ex": "This is an introductory lesson.",
+        "tx": "นี่เป็นบทเรียนแนะนำเบื้องต้น",
+        "hint": "เบื้องต้น, แนะนำ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "proper",
+        "th": "เหมาะสม",
+        "em": "✅",
+        "ex": "Wear proper shoes for sports.",
+        "tx": "สวมรองเท้าที่เหมาะสมในการเล่นกีฬา",
+        "hint": "ถูกต้องและเหมาะกับสถานการณ์",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "impressive",
+        "th": "น่าประทับใจ",
+        "em": "🎶",
+        "ex": "Her drawing was very impressive.",
+        "tx": "ภาพวาดของเธอน่าประทับใจมาก",
+        "hint": "น่าประทับใจ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "examine",
+        "th": "ตรวจสอบ",
+        "em": "💎",
+        "ex": "The doctor will examine my arm.",
+        "tx": "คุณหมอจะตรวจแขนของฉัน",
+        "hint": "ตรวจสอบ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "intelligence",
+        "th": "สติปัญญา",
+        "em": "📖",
+        "ex": "This puzzle tests our intelligence.",
+        "tx": "ปริศนานี้ทดสอบสติปัญญาของเรา",
+        "hint": "สติปัญญา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "asset",
+        "th": "สินทรัพย์",
+        "em": "⛵",
+        "ex": "A bicycle can be a valuable asset.",
+        "tx": "จักรยานอาจเป็นทรัพย์สินที่มีค่า",
+        "hint": "สินทรัพย์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "review",
+        "th": "การทบทวน, บทวิจารณ์",
+        "em": "⭐",
+        "ex": "Let's review our vocabulary before the test.",
+        "tx": "มาทบทวนคำศัพท์ก่อนสอบกัน",
+        "hint": "ความคิดเห็นเกี่ยวกับหนังสือ หนัง หรือสินค้า",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "struggle",
+        "th": "ดิ้นรน",
+        "em": "🎈",
+        "ex": "The little plant struggled to grow.",
+        "tx": "ต้นไม้เล็ก ๆ พยายามดิ้นรนเติบโต",
+        "hint": "ดิ้นรน",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "thirsty",
+        "th": "กระหาย",
+        "em": "🏃",
+        "ex": "I am thirsty after running.",
+        "tx": "ฉันกระหายน้ำหลังวิ่ง",
+        "hint": "กระหาย",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "slip",
+        "th": "ลื่น",
+        "em": "💛",
+        "ex": "Be careful not to slip on the wet floor.",
+        "tx": "ระวังลื่นบนพื้นเปียก",
+        "hint": "ลื่น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "meanwhile",
+        "th": "ในระหว่างนั้น",
+        "em": "⭐",
+        "ex": "Meanwhile, my sister was reading a book.",
+        "tx": "ในระหว่างนั้นพี่สาวกำลังอ่านหนังสือ",
+        "hint": "ในระหว่างนั้น",
+        "alt": [],
+        "pos": "adv."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "R2 Quest 7",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 7",
+    "emoji": "🌸",
+    "words": [
+      {
+        "en": "realize",
+        "th": "ตระหนักความจริง",
+        "em": "🌟",
+        "ex": "I realize that I made a mistake.",
+        "tx": "ฉันตระหนักว่าตัวเองทำผิดพลาด",
+        "hint": "ตระหนักความจริง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "unpack",
+        "th": "นำของออกจากกระเป๋า",
+        "em": "💬",
+        "ex": "Please unpack your suitcase.",
+        "tx": "กรุณานำของออกจากกระเป๋าเดินทาง",
+        "hint": "นำของออกจากกระเป๋า",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "pretend",
+        "th": "แสร้งทำ",
+        "em": "🐾",
+        "ex": "The children pretend to be astronauts.",
+        "tx": "เด็ก ๆ แสร้งทำเป็นนักบินอวกาศ",
+        "hint": "แสร้งทำ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "wheel",
+        "th": "ล้อรถ",
+        "em": "🧭",
+        "ex": "The bicycle wheel needs air.",
+        "tx": "ล้อจักรยานต้องเติมลม",
+        "hint": "ล้อรถ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "confused",
+        "th": "สับสน",
+        "em": "🧪",
+        "ex": "I was confused by the hard question.",
+        "tx": "ฉันสับสนกับคำถามยาก",
+        "hint": "สับสน",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "internally",
+        "th": "ภายในร่างกาย",
+        "em": "🎓",
+        "ex": "The medicine works internally.",
+        "tx": "ยาทำงานภายในร่างกาย",
+        "hint": "ภายในร่างกาย",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "substance",
+        "th": "สาร",
+        "em": "🌿",
+        "ex": "Water is an important substance.",
+        "tx": "น้ำเป็นสารที่สำคัญ",
+        "hint": "สาร",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "handle",
+        "th": "ด้ามจับ / ใช้มือจับ",
+        "em": "💡",
+        "ex": "Hold the handle to open the door.",
+        "tx": "จับที่ด้ามเพื่อเปิดประตู",
+        "hint": "ด้ามจับ / ใช้มือจับ",
+        "alt": [],
+        "pos": "n.,v."
+      },
+      {
+        "en": "bury",
+        "th": "ฝังศพ",
+        "em": "🧩",
+        "ex": "The dog likes to bury its toys.",
+        "tx": "สุนัขชอบฝังของเล่น",
+        "hint": "ฝังศพ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "cruel",
+        "th": "โหดร้าย",
+        "em": "🎯",
+        "ex": "The cruel giant was mean to everyone.",
+        "tx": "ยักษ์โหดร้ายใจร้ายกับทุกคน",
+        "hint": "โหดร้าย",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "out of control",
+        "th": "ควบคุมไม่ได้",
+        "em": "📚",
+        "ex": "The kite flew out of control.",
+        "tx": "ว่าวบินจนควบคุมไม่ได้",
+        "hint": "ควบคุมไม่ได้",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "steer",
+        "th": "บังคับทิศทาง",
+        "em": "🧠",
+        "ex": "You can steer the boat with a paddle.",
+        "tx": "เธอบังคับทิศทางเรือด้วยไม้พายได้",
+        "hint": "บังคับทิศทาง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "convince",
+        "th": "พูดให้เชื่อ",
+        "em": "✨",
+        "ex": "My friend tried to convince me to join the club.",
+        "tx": "เพื่อนพยายามชวนให้ฉันเชื่อและเข้าชมรม",
+        "hint": "พูดให้เชื่อ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "lie",
+        "th": "นอนลง, อยู่ที่",
+        "em": "🏆",
+        "ex": "Lie down and rest for a while.",
+        "tx": "นอนลงพักสักครู่",
+        "hint": "นอนลง, อยู่ที่",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "experimental",
+        "th": "เชิงทดลอง",
+        "em": "🚀",
+        "ex": "We did an experimental science project.",
+        "tx": "พวกเราทำโครงงานวิทยาศาสตร์เชิงทดลอง",
+        "hint": "เชิงทดลอง",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "trunk",
+        "th": "งวงช้าง, ลำต้น",
+        "em": "🌈",
+        "ex": "An elephant uses its trunk to drink water.",
+        "tx": "ช้างใช้งวงดูดน้ำ",
+        "hint": "งวงช้าง, ลำต้น",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "essential",
+        "th": "จำเป็น",
+        "em": "🔍",
+        "ex": "Sleep is essential for growing children.",
+        "tx": "การนอนหลับจำเป็นต่อเด็กที่กำลังเติบโต",
+        "hint": "จำเป็น",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "unique",
+        "th": "เป็นเอกลักษณ์",
+        "em": "🛠️",
+        "ex": "Every snowflake has a unique shape.",
+        "tx": "เกล็ดหิมะแต่ละอันมีรูปร่างเป็นเอกลักษณ์",
+        "hint": "เป็นเอกลักษณ์",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "feature",
+        "th": "ลักษณะเด่น",
+        "em": "🌍",
+        "ex": "This app has a useful feature.",
+        "tx": "แอปนี้มีคุณสมบัติเด่นที่มีประโยชน์",
+        "hint": "ลักษณะเด่น",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "as if",
+        "th": "ราวกับว่า",
+        "em": "🎒",
+        "ex": "He acts as if he knows everything.",
+        "tx": "เขาทำราวกับว่ารู้ทุกอย่าง",
+        "hint": "ราวกับว่า",
+        "alt": [],
+        "pos": "conj."
+      },
+      {
+        "en": "muscle",
+        "th": "กล้ามเนื้อ",
+        "em": "🦋",
+        "ex": "Running helps build strong muscle.",
+        "tx": "การวิ่งช่วยสร้างกล้ามเนื้อแข็งแรง",
+        "hint": "กล้ามเนื้อ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "organ",
+        "th": "อวัยวะ",
+        "em": "🫀",
+        "ex": "The heart is an important organ.",
+        "tx": "หัวใจเป็นอวัยวะสำคัญ",
+        "hint": "ส่วนหนึ่งของร่างกายที่ทำหน้าที่เฉพาะ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "illustrate",
+        "th": "อธิบายให้เห็นภาพ",
+        "em": "🍀",
+        "ex": "Draw a picture to illustrate your story.",
+        "tx": "วาดภาพเพื่ออธิบายเรื่องราวของเธอให้เห็นภาพ",
+        "hint": "อธิบายให้เห็นภาพ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "obvious",
+        "th": "เด่นชัด",
+        "em": "🪄",
+        "ex": "The answer was obvious to everyone.",
+        "tx": "คำตอบชัดเจนสำหรับทุกคน",
+        "hint": "เด่นชัด",
+        "alt": [
+          "apparent"
+        ],
+        "pos": "adj."
+      },
+      {
+        "en": "gem",
+        "th": "อัญมณี",
+        "em": "⚡",
+        "ex": "The museum displayed a beautiful gem.",
+        "tx": "พิพิธภัณฑ์จัดแสดงอัญมณีสวยงาม",
+        "hint": "อัญมณี",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "monument",
+        "th": "อนุสาวรีย์",
+        "em": "🏫",
+        "ex": "We visited a monument in the city.",
+        "tx": "พวกเราไปเยี่ยมชมอนุสาวรีย์ในเมือง",
+        "hint": "อนุสาวรีย์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "marvelous",
+        "th": "ยอดเยี่ยม",
+        "em": "🤩",
+        "ex": "The fireworks were marvelous.",
+        "tx": "ดอกไม้ไฟยอดเยี่ยมมาก",
+        "hint": "ดีมาก น่าประทับใจ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "elderly",
+        "th": "สูงวัย",
+        "em": "🧸",
+        "ex": "We should help elderly people cross the street.",
+        "tx": "เราควรช่วยผู้สูงวัยข้ามถนน",
+        "hint": "สูงวัย",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "responsibility",
+        "th": "ความรับผิดชอบ",
+        "em": "🗺️",
+        "ex": "Taking care of our pets is a responsibility.",
+        "tx": "การดูแลสัตว์เลี้ยงเป็นความรับผิดชอบ",
+        "hint": "ความรับผิดชอบ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "depression",
+        "th": "ความซึมเศร้าหดหู่",
+        "em": "🪁",
+        "ex": "The story talks about depression with care.",
+        "tx": "เรื่องนี้พูดถึงภาวะซึมเศร้าอย่างระมัดระวัง",
+        "hint": "ความซึมเศร้าหดหู่",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "belong",
+        "th": "อยู่ถูกที่ถูกทาง",
+        "em": "🌺",
+        "ex": "I feel that I belong in this team.",
+        "tx": "ฉันรู้สึกว่าตัวเองเป็นส่วนหนึ่งของทีมนี้",
+        "hint": "อยู่ถูกที่ถูกทาง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "prefer",
+        "th": "ชอบมากกว่า",
+        "em": "🎶",
+        "ex": "I prefer apples to oranges.",
+        "tx": "ฉันชอบแอปเปิลมากกว่าส้ม",
+        "hint": "ชอบมากกว่า",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "destination",
+        "th": "จุดหมายปลายทาง",
+        "em": "💎",
+        "ex": "Our destination is the science museum.",
+        "tx": "จุดหมายปลายทางของเราคือพิพิธภัณฑ์วิทยาศาสตร์",
+        "hint": "จุดหมายปลายทาง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "departure",
+        "th": "การออกเดินทาง",
+        "em": "📖",
+        "ex": "The train's departure is at eight.",
+        "tx": "รถไฟออกเดินทางเวลาแปดโมง",
+        "hint": "การออกเดินทาง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "seldom",
+        "th": "แทบจะไม่",
+        "em": "⛵",
+        "ex": "I seldom eat candy before dinner.",
+        "tx": "ฉันแทบไม่กินลูกอมก่อนอาหารเย็น",
+        "hint": "แทบจะไม่",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "blow one's nose",
+        "th": "สั่งน้ำมูก",
+        "em": "🌞",
+        "ex": "Use a tissue to blow your nose.",
+        "tx": "ใช้กระดาษทิชชูสั่งน้ำมูก",
+        "hint": "สั่งน้ำมูก",
+        "alt": [],
+        "pos": "-"
+      },
+      {
+        "en": "forecaster",
+        "th": "ผู้พยากรณ์อากาศ",
+        "em": "🎈",
+        "ex": "The weather forecaster predicted rain.",
+        "tx": "ผู้พยากรณ์อากาศพยากรณ์ว่าฝนจะตก",
+        "hint": "ผู้พยากรณ์อากาศ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "hop",
+        "th": "กระโดดขาเดียว",
+        "em": "🏃",
+        "ex": "Hop on one leg for ten seconds.",
+        "tx": "กระโดดขาเดียวสิบวินาที",
+        "hint": "กระโดดขาเดียว",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "dip",
+        "th": "จุ่ม",
+        "em": "🥕",
+        "ex": "Dip the brush into the paint.",
+        "tx": "จุ่มพู่กันลงในสี",
+        "hint": "นำสิ่งหนึ่งลงไปแตะในของเหลว",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "part",
+        "th": "แยกจากกัน",
+        "em": "⭐",
+        "ex": "The two friends did not want to part.",
+        "tx": "เพื่อนสองคนไม่อยากแยกจากกัน",
+        "hint": "แยกจากกัน",
+        "alt": [],
+        "pos": "v."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "R2 Quest 8",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 8",
+    "emoji": "❄️",
+    "words": [
+      {
+        "en": "vary",
+        "th": "แตกต่าง",
+        "em": "🌟",
+        "ex": "The colors vary from red to blue.",
+        "tx": "สีมีความแตกต่างตั้งแต่แดงถึงน้ำเงิน",
+        "hint": "แตกต่าง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "significantly",
+        "th": "อย่างมีนัยสำคัญ",
+        "em": "💬",
+        "ex": "The score increased significantly.",
+        "tx": "คะแนนเพิ่มขึ้นอย่างมีนัยสำคัญ",
+        "hint": "อย่างมีนัยสำคัญ",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "cashews",
+        "th": "มะม่วงหิมพานต์",
+        "em": "🐾",
+        "ex": "I like cashews as a snack.",
+        "tx": "ฉันชอบกินเม็ดมะม่วงหิมพานต์เป็นของว่าง",
+        "hint": "มะม่วงหิมพานต์",
+        "alt": [],
+        "pos": "n.",
+        "note": "ชีทต้นฉบับสะกด 'cashes' แต่คำที่หมายถึงเม็ดมะม่วงหิมพานต์สะกดว่า cashews"
+      },
+      {
+        "en": "historically",
+        "th": "ในทางประวัติศาสตร์",
+        "em": "🧭",
+        "ex": "Historically, people traveled by horse.",
+        "tx": "ในทางประวัติศาสตร์ผู้คนเดินทางด้วยม้า",
+        "hint": "ในทางประวัติศาสตร์",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "addition",
+        "th": "ส่วนเพิ่ม, การบวก",
+        "em": "➕",
+        "ex": "Addition is one of the first things we learn in maths.",
+        "tx": "การบวกเป็นสิ่งแรก ๆ ที่เราเรียนในคณิตศาสตร์",
+        "hint": "สิ่งที่เพิ่มเข้ามา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "authorize",
+        "th": "อนุญาต",
+        "em": "🎓",
+        "ex": "The principal can authorize the trip.",
+        "tx": "ครูใหญ่สามารถอนุญาตให้เดินทางได้",
+        "hint": "อนุญาต",
+        "alt": [
+          "approve"
+        ],
+        "pos": "v."
+      },
+      {
+        "en": "except",
+        "th": "ยกเว้น",
+        "em": "🌿",
+        "ex": "Everyone came except Tom.",
+        "tx": "ทุกคนมานอกจากทอม",
+        "hint": "ยกเว้น",
+        "alt": [
+          "but"
+        ],
+        "pos": "prep."
+      },
+      {
+        "en": "garbage",
+        "th": "ขยะ",
+        "em": "💡",
+        "ex": "Put the garbage in the bin.",
+        "tx": "ทิ้งขยะลงถัง",
+        "hint": "ขยะ",
+        "alt": [
+          "trash"
+        ],
+        "pos": "n."
+      },
+      {
+        "en": "pursuit",
+        "th": "การแสวงหา",
+        "em": "🧩",
+        "ex": "Her pursuit of knowledge never ends.",
+        "tx": "การแสวงหาความรู้ของเธอไม่เคยสิ้นสุด",
+        "hint": "การแสวงหา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "personality",
+        "th": "บุคลิกภาพ",
+        "em": "🎯",
+        "ex": "Everyone has a different personality.",
+        "tx": "ทุกคนมีบุคลิกภาพต่างกัน",
+        "hint": "บุคลิกภาพ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "fragrant",
+        "th": "หอม",
+        "em": "📚",
+        "ex": "The flowers have a fragrant smell.",
+        "tx": "ดอกไม้มีกลิ่นหอม",
+        "hint": "หอม",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "breeze",
+        "th": "ลมโชยอ่อน ๆ",
+        "em": "🧠",
+        "ex": "A cool breeze blew through the trees.",
+        "tx": "ลมอ่อน ๆ พัดผ่านต้นไม้",
+        "hint": "ลมโชยอ่อน ๆ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "atmosphere",
+        "th": "บรรยากาศ",
+        "em": "✨",
+        "ex": "The classroom had a happy atmosphere.",
+        "tx": "ห้องเรียนมีบรรยากาศร่าเริง",
+        "hint": "บรรยากาศ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "ecotourism",
+        "th": "การท่องเที่ยวเชิงนิเวศ",
+        "em": "🏆",
+        "ex": "Ecotourism helps people enjoy and protect nature.",
+        "tx": "การท่องเที่ยวเชิงนิเวศช่วยให้คนชื่นชมและปกป้องธรรมชาติ",
+        "hint": "การท่องเที่ยวเชิงนิเวศ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "unusual",
+        "th": "แปลก",
+        "em": "🚀",
+        "ex": "I heard an unusual sound outside.",
+        "tx": "ฉันได้ยินเสียงแปลก ๆ ข้างนอก",
+        "hint": "แปลก",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "toast",
+        "th": "ปิ้งขนมปัง",
+        "em": "🌈",
+        "ex": "I like to toast bread for breakfast.",
+        "tx": "ฉันชอบปิ้งขนมปังตอนเช้า",
+        "hint": "ปิ้งขนมปัง",
+        "alt": [],
+        "pos": "n.,v."
+      },
+      {
+        "en": "syndrome",
+        "th": "โรค",
+        "em": "🔍",
+        "ex": "The doctor explained the syndrome to us.",
+        "tx": "คุณหมออธิบายกลุ่มอาการของโรคให้พวกเราฟัง",
+        "hint": "โรค",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "bare",
+        "th": "เปลือยเปล่า",
+        "em": "🛠️",
+        "ex": "The tree had bare branches in winter.",
+        "tx": "ต้นไม้มีแต่กิ่งเปลือยในฤดูหนาว",
+        "hint": "เปลือยเปล่า",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "incoming",
+        "th": "เพิ่งได้รับคัดเลือก",
+        "em": "🌍",
+        "ex": "The incoming students will meet their teachers.",
+        "tx": "นักเรียนใหม่จะได้พบครูของพวกเขา",
+        "hint": "เพิ่งได้รับคัดเลือก",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "enroll",
+        "th": "ลงทะเบียนเรียน",
+        "em": "🎒",
+        "ex": "You must enroll before the class starts.",
+        "tx": "เธอต้องลงทะเบียนก่อนเริ่มเรียน",
+        "hint": "ลงทะเบียนเรียน",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "affect",
+        "th": "กระทบ",
+        "em": "🦋",
+        "ex": "The rain may affect our picnic.",
+        "tx": "ฝนอาจส่งผลกระทบต่อการปิกนิก",
+        "hint": "กระทบ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "respect",
+        "th": "ความเคารพนับถือ",
+        "em": "🌳",
+        "ex": "Show respect to your teachers and friends.",
+        "tx": "แสดงความเคารพต่อครูและเพื่อน ๆ",
+        "hint": "ความเคารพนับถือ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "disorder",
+        "th": "โรค / ความผิดปกติ",
+        "em": "🍀",
+        "ex": "The doctor studied the sleep disorder.",
+        "tx": "คุณหมอศึกษาโรคความผิดปกติของการนอน",
+        "hint": "โรค / ความผิดปกติ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "therapy",
+        "th": "การบำบัด",
+        "em": "🪄",
+        "ex": "The child receives therapy to help speaking.",
+        "tx": "เด็กได้รับการบำบัดเพื่อช่วยเรื่องการพูด",
+        "hint": "การบำบัด",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "treatment",
+        "th": "การรักษา",
+        "em": "⚡",
+        "ex": "The treatment helped the injured dog.",
+        "tx": "การรักษาช่วยสุนัขที่บาดเจ็บ",
+        "hint": "การรักษา",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "mimic",
+        "th": "เลียนแบบ",
+        "em": "🏫",
+        "ex": "Parrots can mimic human voices.",
+        "tx": "นกแก้วเลียนแบบเสียงคนได้",
+        "hint": "เลียนแบบ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "experience",
+        "th": "ประสบ",
+        "em": "🎨",
+        "ex": "I want to experience camping in the forest.",
+        "tx": "ฉันอยากมีประสบการณ์ตั้งแคมป์ในป่า",
+        "hint": "ประสบ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "world record",
+        "th": "สถิติโลก",
+        "em": "🧸",
+        "ex": "The athlete broke a world record.",
+        "tx": "นักกีฬาทำลายสถิติโลก",
+        "hint": "สถิติโลก",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "typical",
+        "th": "โดยทั่วไป",
+        "em": "🗺️",
+        "ex": "It is typical to wear a uniform at school.",
+        "tx": "การใส่เครื่องแบบเป็นเรื่องปกติที่โรงเรียน",
+        "hint": "โดยทั่วไป",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "regular",
+        "th": "สม่ำเสมอ",
+        "em": "🪁",
+        "ex": "Regular exercise keeps us healthy.",
+        "tx": "การออกกำลังกายสม่ำเสมอช่วยให้สุขภาพดี",
+        "hint": "สม่ำเสมอ",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "pattern",
+        "th": "รูปแบบ",
+        "em": "🌺",
+        "ex": "Can you find the pattern in these numbers?",
+        "tx": "เธอหารูปแบบในตัวเลขเหล่านี้ได้ไหม",
+        "hint": "รูปแบบ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "yearly",
+        "th": "ประจำปี",
+        "em": "🎶",
+        "ex": "Our yearly school fair is in November.",
+        "tx": "งานแฟร์ประจำปีของโรงเรียนอยู่ในเดือนพฤศจิกายน",
+        "hint": "ประจำปี",
+        "alt": [
+          "annual"
+        ],
+        "pos": "adj."
+      },
+      {
+        "en": "hibernate",
+        "th": "จำศีล",
+        "em": "💎",
+        "ex": "Some bears hibernate in winter.",
+        "tx": "หมีบางชนิดจำศีลในฤดูหนาว",
+        "hint": "จำศีล",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "tadpole",
+        "th": "ลูกอ๊อด",
+        "em": "📖",
+        "ex": "A tadpole grows into a frog.",
+        "tx": "ลูกอ๊อดโตเป็นกบ",
+        "hint": "ลูกอ๊อด",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "sprout",
+        "th": "งอก",
+        "em": "⛵",
+        "ex": "Seeds sprout when they get water.",
+        "tx": "เมล็ดพืชงอกเมื่อได้รับน้ำ",
+        "hint": "งอก",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "take place",
+        "th": "เกิดขึ้น",
+        "em": "🌞",
+        "ex": "The race will take place tomorrow.",
+        "tx": "การแข่งขันจะเกิดขึ้นพรุ่งนี้",
+        "hint": "เกิดขึ้น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "take the place of",
+        "th": "แทนที่",
+        "em": "🎈",
+        "ex": "My friend will take the place of the captain.",
+        "tx": "เพื่อนของฉันจะทำหน้าที่แทนกัปตัน",
+        "hint": "แทนที่",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "gill",
+        "th": "เหงือกสัตว์",
+        "em": "🏃",
+        "ex": "Fish use gills to breathe underwater.",
+        "tx": "ปลาใช้เหงือกหายใจใต้น้ำ",
+        "hint": "เหงือกสัตว์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "gum",
+        "th": "เหงือกในปาก, ยางเหนียว",
+        "em": "💛",
+        "ex": "Brush your teeth and gums gently.",
+        "tx": "แปรงฟันและเหงือกอย่างเบามือ",
+        "hint": "เหงือกในปาก, ยางเหนียว",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "company",
+        "th": "การอยู่เป็นกลุ่มคณะ",
+        "em": "⭐",
+        "ex": "Good company makes a trip more fun.",
+        "tx": "การมีเพื่อนร่วมทางที่ดีทำให้ทริปสนุกขึ้น",
+        "hint": "การอยู่เป็นกลุ่มคณะ",
+        "alt": [],
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "R2 Quest 9",
+    "subtitle": "R ขั้นต้น (2) ครั้งที่ 9",
+    "emoji": "🌈",
+    "words": [
+      {
+        "en": "pack",
+        "th": "ฝูงสัตว์ที่ล่าด้วยกัน",
+        "em": "🌟",
+        "ex": "Wolves hunt together in a pack.",
+        "tx": "หมาป่าล่าเป็นฝูง",
+        "hint": "ฝูงสัตว์ที่ล่าด้วยกัน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "approach",
+        "th": "เข้าใกล้",
+        "em": "💬",
+        "ex": "The cat began to approach the bird.",
+        "tx": "แมวเริ่มเข้าใกล้นก",
+        "hint": "เข้าใกล้",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "be trapped",
+        "th": "ติดกับ",
+        "em": "🐾",
+        "ex": "The mouse was trapped in a box.",
+        "tx": "หนูติดอยู่ในกล่อง",
+        "hint": "ติดกับ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "train",
+        "th": "ฝึก",
+        "em": "🧭",
+        "ex": "I train every week for the race.",
+        "tx": "ฉันฝึกซ้อมทุกสัปดาห์เพื่อการแข่งขัน",
+        "hint": "ฝึก",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "throughout",
+        "th": "ทั่ว, ตลอด",
+        "em": "🕒",
+        "ex": "We sang throughout the journey.",
+        "tx": "พวกเราร้องเพลงตลอดการเดินทาง",
+        "hint": "ตลอดช่วงเวลาหรือทั่วทั้งพื้นที่",
+        "alt": [],
+        "pos": "prep."
+      },
+      {
+        "en": "attractive",
+        "th": "น่าดึงดูด",
+        "em": "🎓",
+        "ex": "The colorful flowers look attractive.",
+        "tx": "ดอกไม้สีสวยดูน่าดึงดูด",
+        "hint": "น่าดึงดูด",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "prepare",
+        "th": "จัดเตรียม",
+        "em": "🌿",
+        "ex": "Please prepare your bag for school.",
+        "tx": "โปรดเตรียมกระเป๋าไปโรงเรียน",
+        "hint": "จัดเตรียม",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "in advance",
+        "th": "ล่วงหน้า",
+        "em": "💡",
+        "ex": "Book your tickets in advance.",
+        "tx": "จองตั๋วล่วงหน้า",
+        "hint": "ล่วงหน้า",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "arrange",
+        "th": "จัดเรียง, จัดแจง",
+        "em": "🧩",
+        "ex": "Arrange the books from small to large.",
+        "tx": "จัดเรียงหนังสือจากเล็กไปใหญ่",
+        "hint": "จัดเรียง, จัดแจง",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "sharp",
+        "th": "ตรงเวลา",
+        "em": "🎯",
+        "ex": "The class starts at nine o'clock sharp.",
+        "tx": "ชั้นเรียนเริ่มตรงเก้าโมง",
+        "hint": "ตรงเวลา",
+        "alt": [],
+        "pos": "adv."
+      },
+      {
+        "en": "needless",
+        "th": "ไม่จำเป็น",
+        "em": "📚",
+        "ex": "You do not need to make needless noise.",
+        "tx": "เธอไม่จำเป็นต้องส่งเสียงโดยไม่จำเป็น",
+        "hint": "ไม่จำเป็น",
+        "alt": [
+          "unnecessary"
+        ],
+        "pos": "adj."
+      },
+      {
+        "en": "as",
+        "th": "เมื่อ",
+        "em": "🧠",
+        "ex": "I smiled as my friend walked in.",
+        "tx": "ฉันยิ้มเมื่อเพื่อนเดินเข้ามา",
+        "hint": "เมื่อ",
+        "alt": [],
+        "pos": "conj."
+      },
+      {
+        "en": "board",
+        "th": "ขึ้นพาหนะ",
+        "em": "✨",
+        "ex": "We will board the bus at the station.",
+        "tx": "พวกเราจะขึ้นรถเมล์ที่สถานี",
+        "hint": "ขึ้นพาหนะ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "railing",
+        "th": "ราวระเบียง",
+        "em": "🏆",
+        "ex": "Hold the railing when walking downstairs.",
+        "tx": "จับราวบันไดเมื่อเดินลงบันได",
+        "hint": "ราวระเบียง",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "discussion",
+        "th": "การพูดคุยอภิปราย",
+        "em": "🚀",
+        "ex": "Our class had a discussion about recycling.",
+        "tx": "ห้องเรียนของเราพูดคุยเรื่องรีไซเคิล",
+        "hint": "การพูดคุยอภิปราย",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "give up",
+        "th": "เลิกทำ",
+        "em": "🌈",
+        "ex": "Never give up on learning new words.",
+        "tx": "อย่ายอมแพ้ในการเรียนรู้คำศัพท์ใหม่",
+        "hint": "เลิกทำ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "life preserver",
+        "th": "ห่วงยางชูชีพบนเรือ",
+        "em": "🔍",
+        "ex": "A life preserver helps people float in water.",
+        "tx": "ห่วงยางชูชีพช่วยให้คนลอยน้ำ",
+        "hint": "ห่วงยางชูชีพบนเรือ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "miraculous",
+        "th": "เป็นปาฏิหาริย์",
+        "em": "🛠️",
+        "ex": "The rescue was almost miraculous.",
+        "tx": "การช่วยเหลือแทบจะเป็นปาฏิหาริย์",
+        "hint": "เป็นปาฏิหาริย์",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "miracle",
+        "th": "ปาฏิหาริย์",
+        "em": "🌍",
+        "ex": "Finding the lost dog felt like a miracle.",
+        "tx": "การพบสุนัขที่หายไปรู้สึกเหมือนปาฏิหาริย์",
+        "hint": "ปาฏิหาริย์",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "boatload",
+        "th": "เต็มลำเรือ",
+        "em": "🎒",
+        "ex": "A boatload of tourists arrived at the island.",
+        "tx": "นักท่องเที่ยวเต็มลำเรือมาถึงเกาะ",
+        "hint": "เต็มลำเรือ",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "get butterflies in one's stomach",
+        "th": "กระวนกระวาย",
+        "em": "🦋",
+        "ex": "I get butterflies in my stomach before a test.",
+        "tx": "ฉันรู้สึกตื่นเต้นกังวลก่อนสอบ",
+        "hint": "กระวนกระวาย",
+        "alt": [
+          "have butterflies in one's stomach"
+        ],
+        "pos": "id."
+      },
+      {
+        "en": "turn out",
+        "th": "ปรากฏว่า",
+        "em": "🌳",
+        "ex": "It turned out that the answer was easy.",
+        "tx": "ปรากฏว่าคำตอบนั้นง่าย",
+        "hint": "ปรากฏว่า",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "turn into",
+        "th": "กลายเป็น",
+        "em": "🍀",
+        "ex": "The caterpillar will turn into a butterfly.",
+        "tx": "หนอนผีเสื้อจะกลายเป็นผีเสื้อ",
+        "hint": "กลายเป็น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "find out",
+        "th": "ค้นหาข้อมูล",
+        "em": "🪄",
+        "ex": "Let's find out how rainbows form.",
+        "tx": "มาหาคำตอบกันว่าสายรุ้งเกิดขึ้นอย่างไร",
+        "hint": "ค้นหาข้อมูล",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "marble",
+        "th": "หินอ่อน",
+        "em": "⚡",
+        "ex": "The statue is made of marble.",
+        "tx": "รูปปั้นทำจากหินอ่อน",
+        "hint": "หินอ่อน",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "off and on",
+        "th": "บางครั้งบางคราว",
+        "em": "🏫",
+        "ex": "Off and on, it rained all afternoon.",
+        "tx": "ฝนตกเป็นช่วง ๆ ตลอดบ่าย",
+        "hint": "บางครั้งบางคราว",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "fold",
+        "th": "พับ",
+        "em": "🎨",
+        "ex": "Fold the paper into a square.",
+        "tx": "พับกระดาษเป็นสี่เหลี่ยม",
+        "hint": "พับ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "band",
+        "th": "แถบ, วงดนตรี",
+        "em": "🧸",
+        "ex": "My brother plays in the school band.",
+        "tx": "พี่ชายเล่นอยู่ในวงดนตรีโรงเรียน",
+        "hint": "แถบ, วงดนตรี",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "glue",
+        "th": "กาว / ติดด้วยกาว",
+        "em": "🗺️",
+        "ex": "Use glue to stick the paper together.",
+        "tx": "ใช้กาวติดกระดาษเข้าด้วยกัน",
+        "hint": "กาว / ติดด้วยกาว",
+        "alt": [],
+        "pos": "v.,n."
+      },
+      {
+        "en": "in other words",
+        "th": "พูดอีกนัยหนึ่ง",
+        "em": "🪁",
+        "ex": "In other words, we need to work together.",
+        "tx": "พูดอีกนัยหนึ่งคือพวกเราต้องร่วมมือกัน",
+        "hint": "พูดอีกนัยหนึ่ง",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "type",
+        "th": "ชนิด, ประเภท",
+        "em": "🌺",
+        "ex": "What type of animal is this?",
+        "tx": "สัตว์ตัวนี้เป็นชนิดไหน",
+        "hint": "ชนิด, ประเภท",
+        "alt": [],
+        "pos": "n."
+      },
+      {
+        "en": "as for",
+        "th": "ในส่วนของ",
+        "em": "🎶",
+        "ex": "As for me, I like science best.",
+        "tx": "สำหรับฉัน ฉันชอบวิชาวิทยาศาสตร์ที่สุด",
+        "hint": "ในส่วนของ",
+        "alt": [],
+        "pos": "prep."
+      },
+      {
+        "en": "at first",
+        "th": "ทีแรก",
+        "em": "💎",
+        "ex": "At first, I could not solve the puzzle.",
+        "tx": "ทีแรกฉันแก้ปริศนาไม่ได้",
+        "hint": "ทีแรก",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "by accident",
+        "th": "โดยบังเอิญ",
+        "em": "📖",
+        "ex": "We met our teacher by accident at the mall.",
+        "tx": "พวกเราบังเอิญพบคุณครูที่ห้าง",
+        "hint": "โดยบังเอิญ",
+        "alt": [],
+        "pos": "id."
+      },
+      {
+        "en": "take part in",
+        "th": "มีส่วนร่วม",
+        "em": "⛵",
+        "ex": "I want to take part in the school play.",
+        "tx": "ฉันอยากมีส่วนร่วมในละครโรงเรียน",
+        "hint": "มีส่วนร่วม",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "participate",
+        "th": "มีส่วนร่วม",
+        "em": "🎨",
+        "ex": "Everyone can participate in the game.",
+        "tx": "ทุกคนมีส่วนร่วมในเกมได้",
+        "hint": "เข้าร่วมกิจกรรมกับคนอื่น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "connect",
+        "th": "เชื่อมต่อ",
+        "em": "🎈",
+        "ex": "Connect the two wires carefully.",
+        "tx": "เชื่อมสายไฟสองเส้นอย่างระมัดระวัง",
+        "hint": "เชื่อมต่อ",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "be broke",
+        "th": "ถังแตก, ไม่มีเงิน",
+        "em": "🏃",
+        "ex": "I am broke, so I will save my money.",
+        "tx": "ฉันไม่มีเงินแล้วจึงจะเก็บออมเงิน",
+        "hint": "ถังแตก, ไม่มีเงิน",
+        "alt": [],
+        "pos": "adj."
+      },
+      {
+        "en": "stand out",
+        "th": "โดดเด่น",
+        "em": "💛",
+        "ex": "Her bright yellow hat made her stand out.",
+        "tx": "หมวกสีเหลืองสดทำให้เธอโดดเด่น",
+        "hint": "โดดเด่น",
+        "alt": [],
+        "pos": "v."
+      },
+      {
+        "en": "well-behaved",
+        "th": "ประพฤติตัวดี",
+        "em": "⭐",
+        "ex": "Our well-behaved dog sits quietly.",
+        "tx": "สุนัขที่ประพฤติตัวดีของเรานั่งเงียบ ๆ",
+        "hint": "ประพฤติตัวดี",
+        "alt": [],
+        "pos": "adj."
+      }
+    ]
+  }
+]

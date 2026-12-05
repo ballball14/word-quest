@@ -1,3 +1,31 @@
+WORD QUEST - All sets + R ขั้นต้น (2)
+=====================================
+Upload everything inside this ZIP to the ROOT of your existing GitHub Pages repository.
+Do NOT upload the ZIP itself. Keep the assets/ folder structure unchanged.
+
+Pages:
+- index.html       R ขั้นต้น (1), 9 episodes, 360 words
+- r2.html          R ขั้นต้น (2), 9 episodes, 360 words - NEW
+- quest-152.html   152 Zero to Hero (252 terms)
+- phrase-100.html  100 spoken English phrases
+- grammar.html     Grammar Adventure
+- learning-hub.html  Phrasal Verbs, Roots, Parts of Speech
+
+R ขั้นต้น (2) has flashcards with English + Thai examples, word quizzes,
+letter-tap spelling, 9 Epic Slime bosses (80 HP each), retry of incorrect
+words, per-stage best scores, exams, read-aloud, print, and score backup.
+Original PDF pages are visible inside every episode under a collapsible section.
+
+Progress localStorage:
+R (1): word-quest-series-v1
+R (2): word-quest-r2-series-v1 [separate, does not overwrite R1]
+152: wq_152_zero_to_hero_v1
+100 phrases: wq_phrase_chatty100_v1
+
+Some obvious errors in the source sheet are corrected for child spelling
+(e.g. 'cashes' to 'cashews' in R2 chapter 8); source PDF page is still
+available for comparison.
+
 WORD QUEST • EPIC SLIME BOSS • PACKAGE UPDATE
 
 วิธีนำเว็บไซต์ขึ้น GitHub Pages:
