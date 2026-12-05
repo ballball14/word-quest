@@ -43,19 +43,18 @@
 @media print{.quickNext{display:none!important}}
 @media(max-width:760px){.wqCollectionTabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wqCollectionTab:last-child{grid-column:1/-1}}@media(max-width:480px){.wqCollectionTabs{grid-template-columns:1fr}.wqCollectionTab:last-child{grid-column:auto}}
 @media(max-width:760px){.wqCollectionTabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wqCollectionTab:last-child{grid-column:1/-1}}@media(max-width:480px){.wqCollectionTabs{grid-template-columns:1fr}.wqCollectionTab:last-child{grid-column:auto}}
-@media(max-width:760px){.wqCollectionTabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wqCollectionTab:last-child{grid-column:1/-1}}@media(max-width:480px){.wqCollectionTabs{grid-template-columns:1fr}.wqCollectionTab:last-child{grid-column:auto}}
 </style></head><body><main class="wrap"><header class="head"><div class="brand"><div class="brandicon">🎒</div><div><h1>Word Quest ⚔️</h1><div class="sub">Epic Slime Boss Battle • เลือกชุดศัพท์และเก็บความคืบหน้าร่วมกัน</div></div></div><span class="chip">💾 บันทึกคะแนน</span></header>
 <section class="wqCollectionHeader" aria-label="เลือกชุดคำศัพท์ของ Word Quest">
- <div class="wqCollectionHeading"><strong>🎮 เลือกชุดคำศัพท์หรือบทเรียน</strong><span>เกมเดียว • 2 ชุด • รวม 612 คำ</span></div>
+ <div class="wqCollectionHeading"><strong>🎮 เลือกชุดคำศัพท์หรือบทเรียน</strong><span>เกมเดียว • 3 ชุด • รวม 712 คำ/วลี</span></div>
  <nav class="wqCollectionTabs" aria-label="เมนูเกมและบทเรียน">
   <a class="wqCollectionTab" href="index.html" ><span class="wqCollectionTabIcon">🌱</span><span><span class="wqCollectionTabTitle">R ขั้นต้น 1–9</span><span class="wqCollectionTabSmall">9 ตอน • 360 คำ • 9 บอส</span></span></a>
   <a class="wqCollectionTab" href="quest-152.html" aria-current="page"><span class="wqCollectionTabIcon">🏆</span><span><span class="wqCollectionTabTitle">152 Zero to Hero</span><span class="wqCollectionTabSmall">7 ด่าน • 252 คำ • 1 บอส</span><span class="wqActiveTag">กำลังเล่นชุดนี้</span></span></a>
   <a class="wqCollectionTab" href="grammar.html"><span class="wqCollectionTabIcon">📘</span><span><span class="wqCollectionTabTitle">Grammar Adventure</span><span class="wqCollectionTabSmall">12 Tenses • บัตรจำ • Mini Quiz • สะสมดาว</span></span></a>
  </nav>
- <div class="wqCollectionProgress" aria-label="ความคืบหน้ารวมทั้งสองชุด">
-  <div class="wqCollectionProgressTitle"><span>⚔️ ความคืบหน้าทุกชุด</span><b id="wqCollectionTotal">0 / 1,224 ภารกิจ</b></div>
+ <div class="wqCollectionProgress" aria-label="ความคืบหน้ารวมทุกชุด">
+  <div class="wqCollectionProgressTitle"><span>⚔️ ความคืบหน้าทุกชุด</span><b id="wqCollectionTotal">0 / 1,424 ภารกิจ</b></div>
   <div class="wqCollectionTrack"><i id="wqCollectionFill"></i></div>
-  <div class="wqCollectionSplit"><span id="wqProgressR">🌱 R ขั้นต้น: 0/720</span><span id="wqProgress152">🏆 152 Zero to Hero: 0/504</span></div>
+  <div class="wqCollectionSplit"><span id="wqProgressR">🌱 R ขั้นต้น: 0/720</span><span id="wqProgress152">🏆 152 Zero to Hero: 0/504</span><span id="wqProgress100">💬 100 วลี: 0/200</span></div>
  </div>
 </section>
 <div id="root"><section class="panel">กำลังเปิด Word Quest 152… หากเห็นข้อความนี้ตลอด ให้เปิดผ่านลิงก์ GitHub Pages ใน Chrome หรือ Safari</section></div><div class="toast" id="toast" role="status" aria-live="polite"></div><div id="printArea" class="printSheet"></div><div class="footer">152 Zero to Hero • เก็บคะแนนไว้ในเบราว์เซอร์ของเครื่องนี้ • สำรองข้อมูลเป็นระยะ</div></main>
@@ -66,15 +65,17 @@
   function read(key){try{return JSON.parse(localStorage.getItem(key)||'null')}catch(e){return null}}
   function n(a){return Array.isArray(a)?a.length:0}
   function sync(){
-    const old=read('word-quest-series-v1');const special=read('wq_152_zero_to_hero_v1');
+    const old=read('word-quest-series-v1');const special=read('wq_152_zero_to_hero_v1');const phrase=read('wq_phrase_chatty100_v1');
     const bosses=old&&old.bosses&&typeof old.bosses==='object'?Object.values(old.bosses):[];
     const r=Math.min(720,bosses.reduce((sum,b)=>sum+n(b?.quiz)+n(b?.spell),0));
     const t=Math.min(504,n(special?.passed?.quiz)+n(special?.passed?.spell));
+    const p=Math.min(200,n(phrase?.passed?.quiz)+n(phrase?.passed?.spell));
     const $=id=>document.getElementById(id);
-    if($('wqCollectionTotal'))$('wqCollectionTotal').textContent=(r+t).toLocaleString('en-US')+' / 1,224 ภารกิจ';
-    if($('wqCollectionFill'))$('wqCollectionFill').style.width=((r+t)/1224*100)+'%';
+    if($('wqCollectionTotal'))$('wqCollectionTotal').textContent=(r+t+p).toLocaleString('en-US')+' / 1,424 ภารกิจ';
+    if($('wqCollectionFill'))$('wqCollectionFill').style.width=((r+t+p)/1424*100)+'%';
     if($('wqProgressR'))$('wqProgressR').textContent='🌱 R ขั้นต้น: '+r+'/720';
     if($('wqProgress152'))$('wqProgress152').textContent='🏆 152 Zero to Hero: '+t+'/504';
+    if($('wqProgress100'))$('wqProgress100').textContent='💬 100 วลี: '+p+'/200';
   }
   window.wqSyncCollections=sync;
   window.addEventListener('pageshow',sync);

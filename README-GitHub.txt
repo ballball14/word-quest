@@ -14,9 +14,3 @@ GRAMMAR ADVENTURE
 Copy grammar.html, grammar-data.js, and assets/grammar folder alongside index.html and quest-152.html.
 Add future lessons by adding objects to the GRAMMAR_LESSONS array in grammar-data.js.
 The grammar progress is saved in localStorage under wordquest_grammar_adventure_v1 and is separate from vocabulary/boss progress.
-
-
-GRAMMAR ADVENTURE
-Copy grammar.html, grammar-data.js, and assets/grammar folder alongside index.html and quest-152.html.
-Add future lessons by adding objects to the GRAMMAR_LESSONS array in grammar-data.js.
-The grammar progress is saved in localStorage under wordquest_grammar_adventure_v1 and is separate from vocabulary/boss progress.

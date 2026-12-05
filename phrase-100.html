@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6d53cf">
+<title>Phrase Quest — 100 วลีอังกฤษติดปาก</title>
+<style>
+:root{--bg:#f7f4ff;--card:#fff;--line:#e6dff5;--ink:#33295c;--muted:#766f92;--pri:#6d53cf;--pri2:#503ab0;--good:#15956d;--bad:#d15d70;font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% 0,#e7ddff 0,transparent 30%),radial-gradient(circle at 88% 12%,#dff9f1 0,transparent 26%),var(--bg);color:var(--ink)}button,input{font:inherit}button{cursor:pointer;touch-action:manipulation}img{max-width:100%}.wrap{max-width:980px;margin:auto;padding:18px 14px 80px}.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 8px 28px rgba(67,53,126,.08);margin:14px 0}.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{display:flex;gap:12px;align-items:center}.logo{font-size:30px;background:#fff;padding:10px;border:1px solid var(--line);border-radius:18px}.eyebrow{font-size:11px;font-weight:900;color:var(--pri);letter-spacing:1px}.sub{font-size:13px;color:var(--muted)}h1{font-size:clamp(22px,4vw,30px);margin:0}h2{font-size:24px;margin:4px 0 10px}h3{font-size:18px;margin:4px 0}.chip{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;background:#f0ebff;color:#5541ae;font-size:12px;font-weight:900}.btn{border:0;background:linear-gradient(145deg,var(--pri),var(--pri2));color:#fff;border-radius:14px;padding:12px 16px;font-weight:800;min-height:44px}.btn.secondary{background:#f2efff;color:#513faa;border:1px solid #ddd5fb}.btn.outline{background:#fff;color:#513faa;border:1px solid #d5cdee}.btn.warn{background:#fff2f4;color:#ab485c;border:1px solid #f2cbd5}.buttons{display:flex;gap:10px;flex-wrap:wrap}.buttons>*{flex:1 1 160px}.grid2,.grid4,.stageGrid,.sheetGrid{display:grid;gap:12px}.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}.stageGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.sheetGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:12px;border:1px solid #ece7fb;background:#faf8ff;border-radius:14px;text-align:center}.stat b{display:block;font-size:24px;color:#4d399e}.stat small{display:block;font-size:12px;color:var(--muted)}.meter{height:12px;background:#ebe5f9;border-radius:999px;overflow:hidden}.meter>i{display:block;height:100%;background:linear-gradient(90deg,#fa9272,#e94e72);width:0}.stageCard{border:2px solid #e5def6;background:linear-gradient(180deg,#fff,#fcfbff);border-radius:18px;padding:16px;text-align:left;color:inherit}.stageCard:hover{border-color:#917ee6}.stageCard strong{display:block;font-size:18px;margin:6px 0}.stageCard small{display:block;color:var(--muted);line-height:1.5}.boss{background:linear-gradient(135deg,#5543a3,#8f5bce);color:#fff;border-radius:20px;padding:15px}.boss .hp{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:6px 0 8px;font-weight:900}.boss .arena{display:flex;justify-content:center;align-items:center;min-height:170px}.boss img{max-height:160px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.25))}.boss .meter{background:rgba(255,255,255,.18)}.boss .meter>i{background:linear-gradient(90deg,#ffc85a,#ff5d82)}.row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.crumbs{margin-bottom:10px}.crumbs button{background:none;border:0;color:#5a48ba;font-weight:900;padding:4px 0}.list{max-height:460px;overflow:auto}.item{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #efebf8}.item strong{font-size:14px}.item small{display:block;font-size:12px;color:var(--muted)}.status{font-size:12px;color:#5f52a8;font-weight:900;white-space:nowrap}.cardsurface{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:260px;border:2px solid #d9d0fb;background:linear-gradient(160deg,#f7f3ff,#eaf8fe);border-radius:22px;padding:20px;text-align:center;cursor:pointer}.cardsurface .em{font-size:54px}.cardsurface .en{font-size:clamp(24px,5vw,35px);font-weight:900;color:#4a3898;overflow-wrap:anywhere}.cardsurface .th{font-size:20px;font-weight:800}.question{padding:18px;border-radius:18px;background:#f5f1ff;text-align:center;margin:14px 0}.question .em{font-size:36px}.question .en{font-size:clamp(22px,5vw,32px);font-weight:900;overflow-wrap:anywhere}.choiceGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.choice{min-height:72px;border:2px solid #d8cff2;border-radius:14px;background:#fff;color:var(--ink);padding:12px;font-weight:800}.choice.right{background:#e4fbef;border-color:#31aa78}.choice.wrong{background:#fff0f3;border-color:#e47f90}.feedback{margin-top:12px;padding:14px;border-radius:14px;border:1px solid #bfe9d0;background:#ebfbf2}.feedback.bad{border-color:#f1cdc6;background:#fff5f0}.tiles,.bank{display:flex;justify-content:center;gap:7px;flex-wrap:wrap}.slot{width:32px;height:44px;border:2px solid #bfaee8;border-bottom:4px solid #7a67c0;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px}.slot.filled{background:#dff8ef}.letter{width:46px;height:52px;border:2px solid #ad9fde;border-bottom:5px solid #7365bc;border-radius:12px;background:#fff;color:#473694;font-size:22px;font-weight:900}.letter.used{opacity:.25}.search{width:100%;padding:13px;border-radius:14px;border:2px solid #d8d0ef;font-size:16px}.sheetCard{background:#fff;border:1px solid #e4def8;border-radius:16px;padding:12px}.sheetCard img{display:block;border-radius:12px;border:1px solid #ebe7f8}.footer{font-size:12px;color:#867f9a;text-align:center;padding:18px}.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,80px);opacity:0;transition:.25s;background:#342b60;color:#fff;padding:12px 18px;border-radius:14px;max-width:min(90vw,460px);font-size:13px;z-index:100}.toast.show{transform:translate(-50%,0);opacity:1}.printSheet{display:none}
+.wqCollectionHeader{margin:4px 0 20px;padding:15px;background:#fff;border:1px solid #e1e2f4;border-radius:22px;box-shadow:0 8px 26px #4046a316}.wqCollectionHeading{display:flex;justify-content:space-between;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-bottom:12px}.wqCollectionHeading strong{display:block;font-size:15px}.wqCollectionHeading span{font-size:12px;color:#7a7996}.wqCollectionTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.wqCollectionTab{display:flex;gap:10px;align-items:flex-start;padding:12px;border:1px solid #e4e2f6;border-radius:17px;text-decoration:none;color:inherit;background:#faf9ff;min-height:92px}.wqCollectionTab:hover{border-color:#8d7de8;background:#f5f2ff}.wqCollectionTabIcon{font-size:24px;line-height:1}.wqCollectionTabTitle{display:block;font-weight:900;font-size:14px;color:#463b8b}.wqCollectionTabSmall{display:block;margin-top:4px;font-size:11px;color:#77738f;line-height:1.45}.wqActiveTag{display:inline-block;margin-top:8px;background:#eee8ff;color:#573cbd;border-radius:999px;padding:4px 8px;font-size:10px;font-weight:900}.wqCollectionProgress{margin-top:14px;padding:12px;border-radius:16px;background:linear-gradient(180deg,#f9f7ff,#fff);border:1px solid #ebe8fb}.wqCollectionProgressTitle{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:13px;font-weight:800;flex-wrap:wrap}.wqCollectionTrack{margin-top:10px;height:10px;border-radius:999px;background:#ece8fb;overflow:hidden}.wqCollectionTrack i{display:block;height:100%;width:0;background:linear-gradient(90deg,#6b58de,#35c6a8);border-radius:999px}.wqCollectionSplit{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:#736f8f}
+@media(max-width:760px){.wqCollectionTabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid4,.grid2,.stageGrid,.sheetGrid{grid-template-columns:1fr 1fr}.choiceGrid{grid-template-columns:1fr}.slot{width:28px;height:40px}.letter{width:42px;height:48px}}
+@media(max-width:420px){.grid4,.grid2,.stageGrid,.sheetGrid{grid-template-columns:1fr}.wqCollectionTab{min-height:82px;padding:9px 7px}.wqCollectionTabTitle{font-size:12px}.wqCollectionTabSmall{font-size:10px}}
+@media print{@page{size:A4;margin:10mm}body{background:#fff}.noPrint,.wqCollectionHeader,#root,.toast,.head{display:none!important}.printSheet{display:block!important;font-family:Tahoma,Arial,sans-serif;font-size:11px}.printSheet table{border-collapse:collapse;width:100%}.printSheet th,.printSheet td{border:1px solid #ccc;padding:4px;text-align:left}.printSheet section{break-after:page}.printSheet section:last-child{break-after:auto}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="head noPrint"><div class="brand"><span class="logo">💬</span><div><div class="eyebrow">WORD QUEST • PHRASE QUEST</div><h1>100 วลีอังกฤษติดปาก</h1><div class="sub">เพิ่มจากชีทที่ส่งมา เล่นได้เป็นด่าน พร้อมสะสมคะแนนแยกจากชุดศัพท์เดิม</div></div></div><span class="chip" id="saveBadge">💾 บันทึกคะแนน</span></header>
+<section class="wqCollectionHeader noPrint"><div class="wqCollectionHeading"><strong>🎮 เลือกชุดคำศัพท์หรือบทเรียน</strong><span>เกมเดียว • 3 ชุด • รวม 712 คำ/วลี</span></div><nav class="wqCollectionTabs"><a class="wqCollectionTab" href="index.html"><span class="wqCollectionTabIcon">🌱</span><span><span class="wqCollectionTabTitle">R ขั้นต้น 1–9</span><span class="wqCollectionTabSmall">9 ตอน • 360 คำ • 9 บอส</span></span></a><a class="wqCollectionTab" href="quest-152.html"><span class="wqCollectionTabIcon">🏆</span><span><span class="wqCollectionTabTitle">152 Zero to Hero</span><span class="wqCollectionTabSmall">7 ด่าน • 252 คำ • 1 บอส</span></span></a><a class="wqCollectionTab" href="phrase-100.html" aria-current="page"><span class="wqCollectionTabIcon">💬</span><span><span class="wqCollectionTabTitle">100 วลีติดปาก</span><span class="wqCollectionTabSmall">5 ด่าน • 100 วลี • 1 บอส</span><span class="wqActiveTag">กำลังเล่นชุดนี้</span></span></a><a class="wqCollectionTab" href="grammar.html"><span class="wqCollectionTabIcon">📘</span><span><span class="wqCollectionTabTitle">Grammar Adventure</span><span class="wqCollectionTabSmall">12 Tenses • บัตรจำ • Mini Quiz • สะสมดาว</span></span></a></nav><div class="wqCollectionProgress"><div class="wqCollectionProgressTitle"><span>⚔️ ความคืบหน้าทุกชุด</span><b id="wqCollectionTotal">0 / 1,424 ภารกิจ</b></div><div class="wqCollectionTrack"><i id="wqCollectionFill"></i></div><div class="wqCollectionSplit"><span id="wqProgressR">🌱 R ขั้นต้น: 0/720</span><span id="wqProgress152">🏆 152 Zero to Hero: 0/504</span><span id="wqProgress100">💬 100 วลี: 0/200</span></div></div></section>
+<div id="root"></div>
+<div class="footer noPrint">Phrase Quest • ข้อมูลบันทึกไว้ในเบราว์เซอร์นี้ • เปิดได้บน GitHub Pages / Netlify / IIS</div>
+</main>
+<div class="toast" id="toast"></div>
+<div id="printArea" class="printSheet"></div>
+<script>
+const WORDS = [{"en": "Fair enough.", "th": "อืม เข้าใจเหตุผลนะ", "em": "🤝"}, {"en": "Fair point.", "th": "ที่พูดมาก็มีเหตุผลนะ", "em": "🤝"}, {"en": "Point taken.", "th": "โอเค เข้าใจประเด็นที่เธอพูดแล้ว", "em": "🤝"}, {"en": "You're spot on.", "th": "พูดได้ตรงเป๊ะเลย!", "em": "🤝"}, {"en": "You're telling me!", "th": "นั่นสิ! เห็นด้วยสุด ๆ", "em": "🤝"}, {"en": "I hear you.", "th": "เข้าใจนะว่าเธอรู้สึกยังไง", "em": "🤝"}, {"en": "My thoughts exactly.", "th": "คิดเหมือนกันเป๊ะเลย", "em": "🤝"}, {"en": "I'm with you.", "th": "เราเห็นด้วยนะ", "em": "🤝"}, {"en": "You said it.", "th": "ใช่เลย! พูดแทนใจเราเลย", "em": "🤝"}, {"en": "Makes sense.", "th": "อ้อ เข้าใจแล้ว มีเหตุผลนะ", "em": "🤝"}, {"en": "You wish!", "th": "ฝันไปเถอะ!", "em": "🙅"}, {"en": "As if!", "th": "เหอะ อย่างกับจะเป็นแบบนั้น!", "em": "🙅"}, {"en": "Says who?", "th": "ใครบอก?", "em": "🙅"}, {"en": "I doubt it.", "th": "ไม่น่าจะใช่นะ", "em": "🙅"}, {"en": "Not a chance.", "th": "ไม่มีทาง", "em": "🙅"}, {"en": "Nice try.", "th": "เกือบหลอกเราได้แล้วเชียว", "em": "🙅"}, {"en": "Don't push it.", "th": "อย่าได้คืบจะเอาศอกนะ", "em": "🙅"}, {"en": "That's a stretch.", "th": "อันนี้เวิ้งไกลไปหน่อยนะ", "em": "🙅"}, {"en": "Not quite.", "th": "ยังไม่ใช่ซะทีเดียว", "em": "🙅"}, {"en": "You're reaching.", "th": "คุณตีความไกลเกินจริง", "em": "🙅"}, {"en": "What's stopping you?", "th": "อะไรทำให้เธอยังไม่ลงมือล่ะ", "em": "❓"}, {"en": "Ring a bell?", "th": "ฟังดูคุ้น ๆ ไหม", "em": "❓"}, {"en": "What's your take?", "th": "เธอมองเรื่องนี้ยังไง", "em": "❓"}, {"en": "What's the verdict?", "th": "สรุปว่าเป็นยังไงบ้าง", "em": "❓"}, {"en": "How so?", "th": "ยังไงเหรอ", "em": "❓"}, {"en": "How come?", "th": "ทำไมล่ะ", "em": "❓"}, {"en": "What for?", "th": "เอาไปทำอะไรเหรอ", "em": "❓"}, {"en": "What's the rush?", "th": "รีบอะไรขนาดนั้น", "em": "❓"}, {"en": "Dare I ask?", "th": "ฉันถามได้ไหม", "em": "❓"}, {"en": "What's the deal?", "th": "ตกลงเรื่องมันยังไงกันแน่", "em": "❓"}, {"en": "Count me in.", "th": "เอาด้วยนะ", "em": "🎲"}, {"en": "I'm game.", "th": "เอาสิ พร้อมลอง", "em": "🎲"}, {"en": "Sounds fun.", "th": "ฟังดูน่าสนุกนะ", "em": "🎲"}, {"en": "I'll pass.", "th": "ขอผ่านนะ", "em": "🎲"}, {"en": "I'll sit out.", "th": "รอบนี้ขอนั่งดูนะ", "em": "🎲"}, {"en": "Your call.", "th": "เธอตัดสินใจเลย", "em": "🎲"}, {"en": "Either works.", "th": "ได้ทั้งสองแบบ", "em": "🎲"}, {"en": "Works for me.", "th": "แบบนั้นเราโอเค", "em": "🎲"}, {"en": "Suit yourself.", "th": "ก็ตามใจเธอแล้วกัน", "em": "🎲"}, {"en": "I'm torn.", "th": "เลือกไม่ถูกเลย", "em": "🎲"}, {"en": "That's a first.", "th": "เพิ่งเคยเจอแบบนี้ครั้งแรกเลย", "em": "😮"}, {"en": "No wonder.", "th": "มิน่าล่ะ", "em": "😮"}, {"en": "That explains it.", "th": "อ้อ แบบนี้นี่เอง", "em": "😮"}, {"en": "That's a relief.", "th": "ค่อยโล่งใจหน่อย", "em": "😮"}, {"en": "That was close.", "th": "เกือบไปแล้ว", "em": "😮"}, {"en": "Didn't expect that.", "th": "ผิดคาดเลยแฮะ", "em": "😮"}, {"en": "Wouldn't surprise me.", "th": "ถ้าเป็นแบบนั้นก็ไม่แปลกใจนะ", "em": "😮"}, {"en": "Go figure.", "th": "ก็แปลกดีเนอะ", "em": "😮"}, {"en": "That's wild.", "th": "เหลือเชื่อเลยอะ", "em": "😮"}, {"en": "Small world!", "th": "โลกกลมจัง!", "em": "😮"}, {"en": "That reminds me.", "th": "พูดแล้วนึกขึ้นได้", "em": "🗣️"}, {"en": "Funny you ask.", "th": "บังเอิญจังที่ถามเรื่องนี้", "em": "🗣️"}, {"en": "Speaking of which...", "th": "ไหน ๆ ก็พูดถึงเรื่องนี้แล้ว...", "em": "🗣️"}, {"en": "Where to begin?", "th": "จะเริ่มเล่าตรงไหนดีเนี่ย", "em": "🗣️"}, {"en": "Say no more.", "th": "ไม่ต้องพูดต่อ เราเข้าใจแล้ว", "em": "🗣️"}, {"en": "Enough said.", "th": "แค่นี้ก็ชัดแล้ว", "em": "🗣️"}, {"en": "Moving on.", "th": "เอาล่ะ ไปเรื่องต่อไป", "em": "🗣️"}, {"en": "Let's drop it.", "th": "เลิกคุยเรื่องนี้เถอะ", "em": "🗣️"}, {"en": "For what exactly?", "th": "เพื่ออะไรกันแน่เหรอ", "em": "🗣️"}, {"en": "Case closed.", "th": "จบเรื่องนี้ได้แล้ว", "em": "🗣️"}, {"en": "Bear with me.", "th": "ขอเวลาสักครู่นะ", "em": "⏳"}, {"en": "Hold that thought.", "th": "เดี๋ยวค่อยพูดเรื่องนี้ต่อนะ", "em": "⏳"}, {"en": "Give it time.", "th": "ให้เวลามันหน่อย", "em": "⏳"}, {"en": "Try it out.", "th": "ลองดูสิ", "em": "⏳"}, {"en": "Don't rush it.", "th": "ค่อย ๆ ทำ ไม่ต้องรีบ", "em": "⏳"}, {"en": "Don't overthink it.", "th": "อย่าคิดเยอะเกินไป", "em": "⏳"}, {"en": "Sleep on it.", "th": "เก็บไปคิดสักคืนก่อนตัดสินใจ", "em": "⏳"}, {"en": "Make it quick.", "th": "ขอเร็ว ๆ นะ", "em": "⏳"}, {"en": "Easy does it.", "th": "เบา ๆ ค่อย ๆ ทำนะ", "em": "⏳"}, {"en": "Fill me in.", "th": "เล่าให้ฟังหน่อยว่าเรื่องไปถึงไหนแล้ว", "em": "⏳"}, {"en": "Something came up.", "th": "พอดีมีธุระกะทันหัน", "em": "📌"}, {"en": "We'll see.", "th": "เดี๋ยวค่อยว่ากัน", "em": "📌"}, {"en": "Keep me posted.", "th": "คืบหน้ายังไงบอกด้วยนะ", "em": "📌"}, {"en": "I'm on it.", "th": "กำลังจัดการให้อยู่", "em": "📌"}, {"en": "I'll handle it.", "th": "เดี๋ยวเราจัดการเอง", "em": "📌"}, {"en": "Consider it done.", "th": "ได้เลย รับรองว่าจัดการให้เรียบร้อย", "em": "📌"}, {"en": "All sorted.", "th": "จัดการเรียบร้อยแล้ว", "em": "📌"}, {"en": "Any luck?", "th": "เป็นไง ได้ผลไหม", "em": "📌"}, {"en": "No luck.", "th": "ยังไม่สำเร็จเลย", "em": "📌"}, {"en": "We're all set.", "th": "พร้อมหมดแล้ว", "em": "📌"}, {"en": "That's on me.", "th": "เรื่องนี้เราพลาดเอง", "em": "💛"}, {"en": "I owe you.", "th": "ติดหนี้น้ำใจเธอแล้วล่ะ", "em": "💛"}, {"en": "You owe me.", "th": "คราวหน้าเธอต้องช่วยเราคืนนะ", "em": "💛"}, {"en": "No hard feelings?", "th": "ไม่โกรธกันนะ", "em": "💛"}, {"en": "Are we good?", "th": "เราโอเคกันแล้วใช่ไหม", "em": "💛"}, {"en": "Happens to everyone.", "th": "เรื่องแบบนี้เกิดขึ้นได้กับทุกคน", "em": "💛"}, {"en": "Don't blame yourself.", "th": "อย่าโทษตัวเองเลย", "em": "💛"}, {"en": "Don't sweat it.", "th": "อย่าเครียดกับเรื่องนี้เลย", "em": "💛"}, {"en": "Hang in there.", "th": "อดทนไว้นะ", "em": "💛"}, {"en": "I've got you.", "th": "เดี๋ยวเราช่วยเอง", "em": "💛"}, {"en": "Can't be bothered.", "th": "ขี้เกียจทำอะ", "em": "😵"}, {"en": "What a pain.", "th": "ยุ่งยากชะมัด", "em": "😵"}, {"en": "I'm wiped out.", "th": "หมดแรงแล้ว", "em": "😵"}, {"en": "I'm gutted.", "th": "ผิดหวังสุด ๆ เลย", "em": "😵"}, {"en": "I'm so done.", "th": "พอแล้ว ไม่ไหวกับเรื่องนี้แล้ว", "em": "😵"}, {"en": "That's uncalled for.", "th": "แบบนี้ไม่สมควรเลยนะ", "em": "😵"}, {"en": "Get a grip.", "th": "ตั้งสติหน่อย", "em": "😵"}, {"en": "Take a hint.", "th": "รู้ตัวได้แล้ว เขาบอกใบ้ขนาดนี้", "em": "😵"}, {"en": "Don't tempt me.", "th": "อย่ามายั่วนะ เดี๋ยวเอาจริง", "em": "😵"}, {"en": "You're too much.", "th": "เธอนี่เกินไปจริง ๆ เลย", "em": "😵"}].map((w,id)=>({...w,id}));
+const SHEETS = [{"src": "assets/phrases/phrase-cover.webp", "label": "หน้าปก 100 วลีอังกฤษติดปาก"}, {"src": "assets/phrases/phrase-01-10.jpg", "label": "วลี 1–10"}, {"src": "assets/phrases/phrase-11-20.jpg", "label": "วลี 11–20"}, {"src": "assets/phrases/phrase-21-30.webp", "label": "วลี 21–30"}, {"src": "assets/phrases/phrase-31-40.webp", "label": "วลี 31–40"}, {"src": "assets/phrases/phrase-41-50.webp", "label": "วลี 41–50"}, {"src": "assets/phrases/phrase-51-60.webp", "label": "วลี 51–60"}, {"src": "assets/phrases/phrase-61-70.jpg", "label": "วลี 61–70"}, {"src": "assets/phrases/phrase-71-80.jpg", "label": "วลี 71–80"}, {"src": "assets/phrases/phrase-81-90.jpg", "label": "วลี 81–90"}, {"src": "assets/phrases/phrase-91-100.jpg", "label": "วลี 91–100"}];
+const STAGE_STARTS = [0,20,40,60,80,100];
+const STAGES = STAGE_STARTS.length-1;
+const TOTAL = 100;
+const MAX_MISSIONS = 200;
+const KEY = 'wq_phrase_chatty100_v1';
+const BOSS_IMG = 'assets/boss-rainbow.webp';
+const root = document.getElementById('root');
+let state = load();
+let currentStage = 0;
+let currentRun = null;
+let cardIndex = 0;
+let cardFlip = false;
+let searchList = [];
+
+function readJson(key){try{return JSON.parse(localStorage.getItem(key)||'null')}catch(e){return null}}
+function arrLen(v){return Array.isArray(v)?v.length:0}
+function syncCollections(){
+  const old=readJson('word-quest-series-v1');
+  const special=readJson('wq_152_zero_to_hero_v1');
+  const phrase=readJson(KEY);
+  const bosses=old&&old.bosses&&typeof old.bosses==='object'?Object.values(old.bosses):[];
+  const r=Math.min(720,bosses.reduce((sum,b)=>sum+arrLen(b?.quiz)+arrLen(b?.spell),0));
+  const t=Math.min(504,arrLen(special?.passed?.quiz)+arrLen(special?.passed?.spell));
+  const p=Math.min(200,arrLen(phrase?.passed?.quiz)+arrLen(phrase?.passed?.spell));
+  const total=r+t+p;
+  document.getElementById('wqCollectionTotal').textContent = total.toLocaleString('en-US')+' / 1,424 ภารกิจ';
+  document.getElementById('wqCollectionFill').style.width = (total/1424*100)+'%';
+  document.getElementById('wqProgressR').textContent = '🌱 R ขั้นต้น: '+r+'/720';
+  document.getElementById('wqProgress152').textContent = '🏆 152 Zero to Hero: '+t+'/504';
+  document.getElementById('wqProgress100').textContent = '💬 100 วลี: '+p+'/200';
+}
+window.addEventListener('storage', syncCollections);
+window.addEventListener('pageshow', syncCollections);
+
+function esc(s){return String(s??'').replace(/[&<>\"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]))}
+function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().replace(/\s+/g,' ')}
+function letters(s){return norm(s).replace(/[^a-z]/g,'')}
+function shuffle(a){a=[...a]; for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0; [a[i],a[j]]=[a[j],a[i]]} return a}
+function toast(msg){const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toast._tm); toast._tm=setTimeout(()=>t.classList.remove('show'),1800)}
+function stageWords(stage){return WORDS.slice(STAGE_STARTS[stage], STAGE_STARTS[stage+1])}
+function stageSize(stage){return STAGE_STARTS[stage+1]-STAGE_STARTS[stage]}
+function stageDamage(stage){const ids=stageWords(stage).map(w=>w.id); return ids.filter(id=>state.passed.quiz.includes(id)).length + ids.filter(id=>state.passed.spell.includes(id)).length}
+function pending(stage,mode){return stageWords(stage).map(w=>w.id).filter(id=>!state.passed[mode].includes(id))}
+function stageTitle(stage){return ['Agree & React','Disagree & Ask','Join & Choose','Reactions & Flow','Support & Feelings'][stage]}
+function stageSubtitle(stage){return ['วลีเห็นด้วยและรับฟัง','วลีโต้ตอบ ถามกลับ และตั้งข้อสงสัย','วลีชวนตัดสินใจ เลือก และลงมือ','วลีแสดงปฏิกิริยาและคุมบทสนทนา','วลีให้กำลังใจ ขอโทษ และบอกความรู้สึก'][stage]}
+function stageOf(id){for(let i=0;i<STAGES;i++){ if(id<STAGE_STARTS[i+1]) return i } return STAGES-1 }
+function missionCount(){return state.passed.quiz.length + state.passed.spell.length}
+function bossHp(){return Math.max(0, MAX_MISSIONS - missionCount())}
+function save(){localStorage.setItem(KEY, JSON.stringify(state)); document.getElementById('saveBadge').textContent='💾 บันทึกคะแนน'; syncCollections()}
+function load(){
+  const x = readJson(KEY) || {};
+  return {
+    passed:{
+      quiz:Array.from(new Set((x.passed&&x.passed.quiz)||[])).filter(n=>Number.isInteger(n)&&n>=0&&n<TOTAL),
+      spell:Array.from(new Set((x.passed&&x.passed.spell)||[])).filter(n=>Number.isInteger(n)&&n>=0&&n<TOTAL)
+    },
+    best:Array.from({length:STAGES},(_,i)=>({quiz:Math.max(0,Math.min(stageSize(i), x.best?.[i]?.quiz||0)), spell:Math.max(0,Math.min(stageSize(i), x.best?.[i]?.spell||0))})),
+    history:Array.isArray(x.history)?x.history.slice(0,200):[]
+  }
+}
+function speak(text){ if(!('speechSynthesis' in window)) return; speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(text); u.lang='en-US'; u.rate=.95; speechSynthesis.speak(u) }
+function heroBlock(){ return `
+  <div class="boss">
+    <div class="row"><div><div class="eyebrow" style="color:#ffe8a4">💬 PHRASE QUEST BOSS</div><h2 style="margin:4px 0 2px;color:#fff">Chatty Slime Supreme</h2><div class="sub" style="color:#ece4ff">ผ่านคำถาม 2 โหมดให้ครบ 200 ภารกิจเพื่อปราบบอส</div></div><span class="chip" style="background:#ffffff22;color:#fff">${missionCount()} / ${MAX_MISSIONS}</span></div>
+    <div class="hp"><span>Boss HP</span><span>${bossHp()} / ${MAX_MISSIONS}</span></div>
+    <div class="meter"><i style="width:${missionCount()/MAX_MISSIONS*100}%"></i></div>
+    <div class="arena"><img src="${BOSS_IMG}" alt="boss"></div>
+    <div class="sub" style="color:#ece4ff">🎯 ผ่านโหมดทาย ${state.passed.quiz.length}/${TOTAL} • ✏️ ผ่านโหมดสะกด ${state.passed.spell.length}/${TOTAL}</div>
+  </div>` }
+function crumb(label){ return `<div class="crumbs noPrint"><button onclick="window.phraseQuest.goHome()">← กลับหน้าแรก</button> / <span class="sub">${label}</span></div>` }
+
+function renderHome(){
+  root.innerHTML = `
+  <section class="panel">
+    <div class="row"><div><div class="eyebrow">LEARN • PLAY • SPEAK</div><h2>100 วลีอังกฤษติดปาก</h2><div class="sub">แบ่งเป็น 5 ด่าน ด่านละ 20 วลี พร้อมบัตรคำ เกมทายความหมาย เกมสะกดคำ ค้นหาวลี และดูชีทต้นฉบับ</div></div><span class="chip">5 ด่าน • 100 วลี • 200 ภารกิจ</span></div>
+    ${heroBlock()}
+    <div class="grid4" style="margin-top:14px">
+      <div class="stat"><small>💬 วลีทั้งหมด</small><b>${TOTAL}</b></div>
+      <div class="stat"><small>⚔️ ภารกิจผ่านแล้ว</small><b>${missionCount()}</b></div>
+      <div class="stat"><small>🏆 ด่านเคลียร์ 100%</small><b>${Array.from({length:STAGES},(_,s)=>stageDamage(s)===stageSize(s)*2).filter(Boolean).length}</b></div>
+      <div class="stat"><small>📚 ชีทต้นฉบับ</small><b>${SHEETS.length}</b></div>
+    </div>
+    <div class="buttons noPrint" style="margin-top:14px">
+      <button class="btn" id="btnSearch">🔎 ค้นหาวลี</button>
+      <button class="btn secondary" id="btnSheets">🖼️ ดูชีทต้นฉบับ</button>
+      <button class="btn secondary" id="btnReport">📊 สรุปคะแนน</button>
+      <button class="btn outline" id="btnPrint">🖨️ พิมพ์สรุป</button>
+    </div>
+    <div class="buttons noPrint" style="margin-top:10px">
+      <button class="btn outline" id="btnExport">⬇️ สำรองคะแนน</button>
+      <button class="btn warn" id="btnReset">🗑️ ล้างคะแนน</button>
+    </div>
+  </section>
+  <section class="panel">
+    <div class="row"><h3>🗺️ เลือกด่าน</h3><div class="sub">ด่านละ 20 วลี</div></div>
+    <div class="stageGrid">${Array.from({length:STAGES},(_,s)=>`
+      <button class="stageCard" data-stage="${s}">
+        <div class="eyebrow">STAGE ${s+1}</div>
+        <strong>${stageTitle(s)}</strong>
+        <small>${stageSubtitle(s)}</small>
+        <small style="margin-top:10px">🎯 ${stageWords(s).filter(w=>state.passed.quiz.includes(w.id)).length}/${stageSize(s)} • ✏️ ${stageWords(s).filter(w=>state.passed.spell.includes(w.id)).length}/${stageSize(s)}</small>
+        <div class="meter" style="margin-top:10px"><i style="width:${stageDamage(s)/(stageSize(s)*2)*100}%"></i></div>
+      </button>`).join('')}</div>
+  </section>`;
+  document.querySelectorAll('[data-stage]').forEach(el=>el.onclick=()=>{currentStage=Number(el.dataset.stage); renderStage(currentStage)});
+  document.getElementById('btnSearch').onclick = renderSearch;
+  document.getElementById('btnSheets').onclick = renderSheets;
+  document.getElementById('btnReport').onclick = renderReport;
+  document.getElementById('btnPrint').onclick = printSheet;
+  document.getElementById('btnExport').onclick = exportScores;
+  document.getElementById('btnReset').onclick = ()=>{ if(confirm('ล้างคะแนนชุด 100 วลีทั้งหมดหรือไม่?')){ state=load(); state.passed={quiz:[],spell:[]}; state.best=Array.from({length:STAGES},()=>({quiz:0,spell:0})); state.history=[]; save(); renderHome(); toast('ล้างคะแนนแล้ว') } };
+}
+
+function renderStage(stage){
+  currentStage = stage;
+  root.innerHTML = `${crumb('ด่าน '+(stage+1))}
+  <section class="panel">
+    <div class="row"><div><div class="eyebrow">STAGE ${stage+1}</div><h2>${stageTitle(stage)}</h2><div class="sub">${stageSubtitle(stage)} • วลี ${STAGE_STARTS[stage]+1}–${STAGE_STARTS[stage+1]}</div></div><span class="chip">${stageSize(stage)} วลี</span></div>
+    <div class="grid2" style="margin-top:12px"><div class="stat"><small>🎯 สูงสุดโหมดทาย</small><b>${state.best[stage].quiz} / ${stageSize(stage)}</b></div><div class="stat"><small>✏️ สูงสุดโหมดสะกด</small><b>${state.best[stage].spell} / ${stageSize(stage)}</b></div></div>
+    <div class="buttons noPrint" style="margin-top:14px"><button class="btn" id="goCards">🃏 บัตรคำ</button><button class="btn secondary" id="goQuiz">🎯 ทายความหมาย</button><button class="btn secondary" id="goSpell">✏️ สะกดวลี</button><button class="btn outline" id="goRetry">⚔️ แก้มือคำค้าง</button></div>
+    <div class="list" style="margin-top:14px">${stageWords(stage).map(w=>`<div class="item"><div><strong>${w.id+1}. ${esc(w.en)}</strong><small>${esc(w.th)}</small></div><span class="status">${state.passed.quiz.includes(w.id)?'🎯':''} ${state.passed.spell.includes(w.id)?'✏️':''}</span></div>`).join('')}</div>
+  </section>`;
+  document.getElementById('goCards').onclick=()=>{cardIndex=0; cardFlip=false; renderCard(0,false)};
+  document.getElementById('goQuiz').onclick=()=>startRun('quiz', stageWords(stage).map(w=>w.id));
+  document.getElementById('goSpell').onclick=()=>startRun('spell', stageWords(stage).map(w=>w.id));
+  document.getElementById('goRetry').onclick=renderRetry;
+}
+
+function renderCard(index, fromSearch){
+  const list = fromSearch ? searchList : stageWords(currentStage);
+  if(!list.length) return;
+  cardIndex = Math.max(0, Math.min(index, list.length-1));
+  const w = list[cardIndex];
+  root.innerHTML = `${crumb('บัตรคำ')}
+  <section class="panel">
+    <div class="row"><h2>🃏 บัตรคำ</h2><div class="sub">${cardIndex+1} / ${list.length} • แตะการ์ดเพื่อพลิก</div></div>
+    <div class="cardsurface" id="card"><div class="em">${w.em}</div>${!cardFlip?`<div class="en">${esc(w.en)}</div><div class="sub">แตะเพื่อดูคำแปล</div>`:`<div class="th">${esc(w.th)}</div><div class="en">${esc(w.en)}</div><div class="sub">แตะเพื่อกลับด้านหน้า</div>`}</div>
+    <div class="buttons noPrint" style="margin-top:14px"><button class="btn secondary" id="sayCard">🔊 ฟังวลี</button><button class="btn outline" id="prevCard" ${cardIndex===0?'disabled':''}>← ก่อนหน้า</button><button class="btn" id="nextCard">${cardIndex===list.length-1?'จบชุดคำนี้':'ถัดไป →'}</button></div>
+  </section>`;
+  document.getElementById('card').onclick=()=>{cardFlip=!cardFlip; renderCard(cardIndex, fromSearch)};
+  document.getElementById('sayCard').onclick=()=>speak(w.en);
+  document.getElementById('prevCard').onclick=()=>{cardFlip=false; renderCard(cardIndex-1, fromSearch)};
+  document.getElementById('nextCard').onclick=()=>{ if(cardIndex===list.length-1){ fromSearch?renderSearch():renderStage(currentStage) } else { cardFlip=false; renderCard(cardIndex+1, fromSearch) } };
+}
+
+function choicesFor(id){ const correct=WORDS[id]; const pool=shuffle(stageWords(stageOf(id)).filter(w=>w.id!==id)).slice(0,3); return shuffle([correct,...pool]).slice(0,4) }
+function letterBank(word){ const core=letters(word.en).split(''); const extra='etaoinshrdlucm'.split(''); let all=core.concat(extra).slice(0, Math.max(core.length+3, 12)); while(all.length<Math.min(core.length+4,14)) all.push(extra[all.length%extra.length]); return shuffle(all) }
+function startRun(mode, ids){ if(!ids.length){ toast('ด่านนี้ผ่านครบแล้ว'); return; } currentRun={ mode, stage:currentStage, order:shuffle(ids), pos:0, score:0, streak:0, bestStreak:0, answered:false, selected:null, picks:[], bank:null, correct:false, damage:false }; renderGame() }
+function nowWord(){ return WORDS[currentRun.order[currentRun.pos]] }
+function renderGame(){
+  const w=nowWord();
+  const done=currentRun.answered;
+  let body='';
+  if(currentRun.mode==='quiz'){
+    const opts=choicesFor(w.id); currentRun.options=opts.map(x=>x.id);
+    body = `<div class="question"><div class="em">${w.em}</div><div class="en">${esc(w.en)}</div><div class="sub">วลีนี้แปลว่าอะไร?</div></div><div class="choiceGrid">${opts.map((o,i)=>`<button class="choice ${done?(o.id===w.id?'right':currentRun.selected===i?'wrong':''):''}" data-choice="${i}" ${done?'disabled':''}>${esc(o.th)}</button>`).join('')}</div>`;
+  } else {
+    if(!currentRun.bank) currentRun.bank = letterBank(w);
+    const selected = currentRun.picks.map(i=>currentRun.bank[i]).join('');
+    body = `<div class="question"><div class="em">${w.em}</div><div class="en">${esc(w.th)}</div><div class="sub">สะกดวลีภาษาอังกฤษให้ถูกต้อง</div></div><div class="tiles">${letters(w.en).split('').map((ch,idx)=>`<span class="slot ${idx<selected.length?'filled':''}">${selected[idx]||''}</span>`).join('')}</div><div class="bank" style="margin-top:14px">${currentRun.bank.map((ch,i)=>`<button class="letter ${currentRun.picks.includes(i)?'used':''}" data-letter="${i}" ${currentRun.picks.includes(i)?'disabled':''}>${ch.toUpperCase()}</button>`).join('')}</div><div class="buttons noPrint" style="margin-top:14px"><button class="btn secondary" id="undoBtn" ${!currentRun.picks.length?'disabled':''}>↶ ย้อน</button><button class="btn outline" id="clearBtn" ${!currentRun.picks.length?'disabled':''}>ล้าง</button><button class="btn" id="checkBtn">✅ ตรวจคำตอบ</button></div><div class="sub" style="margin-top:8px">ระบบสะกดจะไม่สนช่องว่างและเครื่องหมายตอนตรวจคำตอบ</div>`;
+  }
+  root.innerHTML = `${crumb(currentRun.mode==='quiz'?'ทายความหมาย':'สะกดวลี')}
+  <section class="panel">
+    <div class="row"><h2>${currentRun.mode==='quiz'?'🎯 ทายความหมาย':'✏️ สะกดวลี'}</h2><div class="sub">ด่าน ${currentRun.stage+1} • ข้อ ${currentRun.pos+1} / ${currentRun.order.length}</div></div>
+    <div class="meter"><i style="width:${currentRun.pos/currentRun.order.length*100}%;background:#49bca4"></i></div>
+    ${heroBlock()}
+    <div class="grid4" style="margin:13px 0"><div class="stat"><small>⭐ คะแนน</small><b>${currentRun.score}</b></div><div class="stat"><small>🔥 คอมโบ</small><b>${currentRun.streak}</b></div><div class="stat"><small>🏆 ต่อเนื่องสูงสุด</small><b>${currentRun.bestStreak}</b></div><div class="stat"><small>⚔️ ภารกิจผ่านแล้ว</small><b>${missionCount()}</b></div></div>
+    ${body}
+    ${done?`<div class="feedback ${currentRun.correct?'':'bad'}"><strong>${currentRun.correct?(currentRun.damage?'⚔️ โจมตีสำเร็จ! Boss HP -1':'⭐ ตอบถูก! คำนี้เคยผ่านแล้ว'):'💡 ลองทบทวนคำนี้อีกครั้ง'}</strong><div style="margin-top:6px"><b>${esc(w.en)}</b> = ${esc(w.th)}</div></div>`:''}
+    <div class="buttons noPrint" style="margin-top:14px"><button class="btn secondary" id="sayNow">🔉 ฟังวลี</button><button class="btn" id="nextRun">${done?'คำถัดไป →':'ข้ามข้อนี้ →'}</button></div>
+  </section>`;
+  document.getElementById('sayNow').onclick=()=>speak(w.en);
+  document.getElementById('nextRun').onclick=nextRun;
+  if(currentRun.mode==='quiz' && !done){ document.querySelectorAll('[data-choice]').forEach(el=>el.onclick=()=>answerQuiz(Number(el.dataset.choice))) }
+  if(currentRun.mode==='spell' && !done){
+    document.querySelectorAll('[data-letter]').forEach(el=>el.onclick=()=>{const i=Number(el.dataset.letter); if(currentRun.picks.includes(i)) return; currentRun.picks.push(i); renderGame()});
+    document.getElementById('undoBtn').onclick=()=>{ currentRun.picks.pop(); renderGame() };
+    document.getElementById('clearBtn').onclick=()=>{ currentRun.picks=[]; renderGame() };
+    document.getElementById('checkBtn').onclick=()=>answerSpell();
+  }
+}
+function answerQuiz(choiceIdx){ const w=nowWord(); currentRun.answered=true; currentRun.selected=choiceIdx; currentRun.correct = currentRun.options[choiceIdx]===w.id; finalizeAnswer() }
+function answerSpell(){ const w=nowWord(); currentRun.answered=true; currentRun.correct = currentRun.picks.map(i=>currentRun.bank[i]).join('')===letters(w.en); finalizeAnswer() }
+function finalizeAnswer(){ const w=nowWord(); currentRun.damage=false; if(currentRun.correct){ currentRun.score++; currentRun.streak++; currentRun.bestStreak=Math.max(currentRun.bestStreak,currentRun.streak); if(!state.passed[currentRun.mode].includes(w.id)){ state.passed[currentRun.mode].push(w.id); currentRun.damage=true; save() } } else { currentRun.streak=0 } renderGame() }
+function nextRun(){ if(!currentRun.answered){ currentRun.answered=true; currentRun.correct=false; renderGame(); return; } currentRun.pos++; if(currentRun.pos>=currentRun.order.length){ finishRun(); return; } currentRun.answered=false; currentRun.selected=null; currentRun.picks=[]; currentRun.bank=null; renderGame() }
+function finishRun(){ const s=currentRun.stage, m=currentRun.mode; if(currentRun.score>state.best[s][m]) state.best[s][m]=currentRun.score; state.history.unshift({stage:s+1,mode:m,correct:currentRun.score,total:currentRun.order.length,at:new Date().toISOString()}); state.history=state.history.slice(0,200); save(); if(bossHp()===0){ renderVictory(); return; } root.innerHTML = `${crumb('จบด่าน')}<section class="panel"><div style="text-align:center;font-size:60px">${currentRun.score===currentRun.order.length?'🏆':'🌟'}</div><h2 style="text-align:center">จบด่านแล้ว!</h2><div style="text-align:center;font-size:42px;font-weight:900">${currentRun.score} / ${currentRun.order.length}</div><div class="sub" style="text-align:center">Boss HP เหลือ ${bossHp()} / ${MAX_MISSIONS}</div><div class="buttons noPrint" style="margin-top:16px"><button class="btn" id="retryMode">⚔️ แก้มือคำที่ค้าง</button><button class="btn secondary" id="backStage">🏠 กลับด่าน</button></div></section>`; document.getElementById('retryMode').onclick=()=>startRun(m, pending(s,m)); document.getElementById('backStage').onclick=()=>renderStage(s) }
+function renderVictory(){ root.innerHTML=`${crumb('Victory')}<section class="panel" style="text-align:center"><div style="font-size:76px">🏆✨</div><h2>VICTORY!</h2><div class="sub">ปราบ Chatty Slime Supreme สำเร็จแล้ว</div><img src="${BOSS_IMG}" alt="boss" style="width:min(100%,340px);max-height:240px;object-fit:contain"><div style="font-size:24px;font-weight:900;color:#24a56c">Boss HP: 0 / ${MAX_MISSIONS}</div><p>คุณผ่านครบ 100 วลี × 2 โหมดแล้ว</p><button class="btn noPrint" onclick="window.phraseQuest.goHome()">🏠 กลับหน้าแรก</button></section>` }
+function renderRetry(){ const items=stageWords(currentStage).filter(w=>!state.passed.quiz.includes(w.id)||!state.passed.spell.includes(w.id)); root.innerHTML=`${crumb('แก้มือ')}<section class="panel"><h2>⚔️ ภารกิจแก้มือด่าน ${currentStage+1}</h2><div class="sub">เหลือวลีค้าง ${items.length} วลี</div><div class="buttons noPrint" style="margin-top:14px"><button class="btn secondary" id="retryQuiz">🎯 แก้มือโหมดทาย</button><button class="btn secondary" id="retrySpell">✏️ แก้มือโหมดสะกด</button><button class="btn outline" id="backStage">🏠 กลับด่าน</button></div><div class="list" style="margin-top:14px">${items.map(w=>`<div class="item"><div><strong>${w.id+1}. ${esc(w.en)}</strong><small>${esc(w.th)}</small></div><span class="status">${!state.passed.quiz.includes(w.id)?'🎯 ':''}${!state.passed.spell.includes(w.id)?'✏️':''}</span></div>`).join('')||'<div class="sub">ด่านนี้ผ่านครบแล้ว</div>'}</div></section>`; document.getElementById('retryQuiz').onclick=()=>startRun('quiz', pending(currentStage,'quiz')); document.getElementById('retrySpell').onclick=()=>startRun('spell', pending(currentStage,'spell')); document.getElementById('backStage').onclick=()=>renderStage(currentStage) }
+function renderSearch(){ root.innerHTML=`${crumb('ค้นหาวลี')}<section class="panel"><h2>🔎 ค้นหาวลี</h2><input id="searchInput" class="search" type="search" placeholder="ค้นภาษาอังกฤษหรือไทย เช่น fair enough, ไม่โกรธกันนะ"><div id="searchResults" class="list" style="margin-top:14px"></div></section>`; const input=document.getElementById('searchInput'); input.oninput=updateSearch; updateSearch() }
+function updateSearch(){ const q=norm(document.getElementById('searchInput').value); searchList=WORDS.filter(w=>!q||norm(w.en).includes(q)||norm(w.th).includes(q)); document.getElementById('searchResults').innerHTML = `<div class="sub" style="margin-bottom:8px">พบ ${searchList.length} วลี</div>` + searchList.slice(0,q?100:25).map(w=>`<div class="item"><div><strong>${w.id+1}. ${esc(w.en)}</strong><small>${esc(w.th)}</small></div><div class="buttons" style="flex:0 0 160px"><button class="btn secondary openCard" data-id="${w.id}">บัตรคำ</button><button class="btn outline sayWord" data-id="${w.id}">ฟัง</button></div></div>`).join(''); document.querySelectorAll('.openCard').forEach(el=>el.onclick=()=>{const id=Number(el.dataset.id); renderCard(searchList.findIndex(x=>x.id===id), true)}); document.querySelectorAll('.sayWord').forEach(el=>el.onclick=()=>speak(WORDS[Number(el.dataset.id)].en)) }
+function renderSheets(){ root.innerHTML=`${crumb('ชีทต้นฉบับ')}<section class="panel"><div class="row"><div><h2>🖼️ ชีทต้นฉบับ 100 วลี</h2><div class="sub">รวมภาพหน้าปกและหน้ารายการวลี 1–100 ที่คุณส่งมา</div></div><span class="chip">${SHEETS.length} ภาพ</span></div><div class="sheetGrid" style="margin-top:14px">${SHEETS.map(s=>`<article class="sheetCard"><div style="font-weight:900;margin-bottom:8px">${esc(s.label)}</div><img loading="lazy" src="${s.src}" alt="${esc(s.label)}"></article>`).join('')}</div></section>` }
+function renderReport(){ root.innerHTML=`${crumb('สรุปคะแนน')}<section class="panel"><h2>📊 สรุปคะแนนชุด 100 วลี</h2>${heroBlock()}<div class="grid2" style="margin-top:14px">${Array.from({length:STAGES},(_,s)=>`<div class="stat"><b>ด่าน ${s+1}</b><small>🎯 ${state.best[s].quiz}/${stageSize(s)} • ✏️ ${state.best[s].spell}/${stageSize(s)}</small><small>ภารกิจด่าน ${stageDamage(s)}/${stageSize(s)*2}</small></div>`).join('')}</div><h3 style="margin-top:16px">วลีที่ยังไม่ผ่าน</h3><div class="list">${WORDS.filter(w=>!state.passed.quiz.includes(w.id)||!state.passed.spell.includes(w.id)).map(w=>`<div class="item"><div><strong>${esc(w.en)}</strong><small>${esc(w.th)} • ด่าน ${stageOf(w.id)+1}</small></div><span class="status">${!state.passed.quiz.includes(w.id)?'🎯 ':''}${!state.passed.spell.includes(w.id)?'✏️':''}</span></div>`).join('')||'<div class="sub">ผ่านครบทุกภารกิจแล้ว 🎉</div>'}</div></section>` }
+function exportScores(){ const payload={format:'phrase-quest-100-v1', exportedAt:new Date().toISOString(), state}; const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'})); const a=document.createElement('a'); a.href=url; a.download='phrase_quest_100_scores.json'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),1000); toast('สำรองคะแนนแล้ว') }
+function printSheet(){ const html = Array.from({length:STAGES},(_,s)=>`<section><h2>100 วลีอังกฤษติดปาก — ด่าน ${s+1}</h2><table><thead><tr><th>No.</th><th>English Phrase</th><th>Meaning</th></tr></thead><tbody>${stageWords(s).map(w=>`<tr><td>${w.id+1}</td><td>${esc(w.en)}</td><td>${esc(w.th)}</td></tr>`).join('')}</tbody></table></section>`).join(''); document.getElementById('printArea').innerHTML=html; root.innerHTML=`${crumb('พิมพ์สรุป')}<section class="panel"><h2>🖨️ พิมพ์หรือบันทึก PDF</h2><div class="sub">สร้างสรุปครบทั้ง 100 วลี แยกเป็น 5 ด่าน</div><div class="buttons noPrint" style="margin-top:14px"><button class="btn" onclick="window.print()">🖨️ พิมพ์ / บันทึก PDF</button><button class="btn secondary" onclick="window.phraseQuest.goHome()">🏠 กลับหน้าแรก</button></div></section>` }
+window.phraseQuest = {goHome:renderHome};
+syncCollections(); save(); renderHome();
+</script>
+</body>
+</html>
