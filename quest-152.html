@@ -13,7 +13,7 @@
 .wqCollectionHeader{margin:4px 0 20px;padding:15px;background:#fff;border:1px solid #e1e2f4;border-radius:22px;box-shadow:0 8px 26px #4046a316}
 .wqCollectionHeading{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;margin:0 2px 12px}
 .wqCollectionHeading strong{color:#353269;font-size:14px}.wqCollectionHeading span{color:#737b96;font-weight:650}
-.wqCollectionTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.wqCollectionTabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px}
 .wqCollectionTab{display:flex;gap:11px;align-items:center;text-decoration:none!important;color:#394361!important;padding:13px;border:2px solid #e1e4f2;border-radius:16px;background:#f9faff;min-height:88px;transition:transform .15s ease,border-color .15s ease}
 .wqCollectionTab:hover{border-color:#a69bf0;background:#f6f4ff}.wqCollectionTab:active{transform:scale(.985)}
 .wqCollectionTab[aria-current=page]{border-color:#715fdf;background:linear-gradient(125deg,#f0edff,#f4fffb);box-shadow:inset 0 0 0 1px #d6d0ff}
@@ -43,14 +43,20 @@
 @media print{.quickNext{display:none!important}}
 @media(max-width:760px){.wqCollectionTabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wqCollectionTab:last-child{grid-column:1/-1}}@media(max-width:480px){.wqCollectionTabs{grid-template-columns:1fr}.wqCollectionTab:last-child{grid-column:auto}}
 @media(max-width:760px){.wqCollectionTabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wqCollectionTab:last-child{grid-column:1/-1}}@media(max-width:480px){.wqCollectionTabs{grid-template-columns:1fr}.wqCollectionTab:last-child{grid-column:auto}}
+.wqCollectionTabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(min-width:761px){.wqCollectionTab{padding:10px 8px;gap:7px}.wqCollectionTabIcon{font-size:25px}.wqCollectionTabTitle{font-size:13px}.wqCollectionTabSmall{font-size:11px}}
+@media(max-width:760px){.wqCollectionTabs{grid-template-columns:repeat(2,minmax(0,1fr))}.wqCollectionTab:last-child{grid-column:auto}}
+@media(max-width:480px){.wqCollectionTabs{grid-template-columns:1fr}}
 </style></head><body><main class="wrap"><header class="head"><div class="brand"><div class="brandicon">🎒</div><div><h1>Word Quest ⚔️</h1><div class="sub">Epic Slime Boss Battle • เลือกชุดศัพท์และเก็บความคืบหน้าร่วมกัน</div></div></div><span class="chip">💾 บันทึกคะแนน</span></header>
 <section class="wqCollectionHeader" aria-label="เลือกชุดคำศัพท์ของ Word Quest">
- <div class="wqCollectionHeading"><strong>🎮 เลือกชุดคำศัพท์หรือบทเรียน</strong><span>เกมเดียว • 3 ชุด • รวม 712 คำ/วลี</span></div>
+ <div class="wqCollectionHeading"><strong>🎮 เลือกชุดคำศัพท์หรือบทเรียน</strong><span>เกมเดียว • 3 ชุดศัพท์ + 2 หมวดบทเรียน</span></div>
  <nav class="wqCollectionTabs" aria-label="เมนูเกมและบทเรียน">
   <a class="wqCollectionTab" href="index.html" ><span class="wqCollectionTabIcon">🌱</span><span><span class="wqCollectionTabTitle">R ขั้นต้น 1–9</span><span class="wqCollectionTabSmall">9 ตอน • 360 คำ • 9 บอส</span></span></a>
   <a class="wqCollectionTab" href="quest-152.html" aria-current="page"><span class="wqCollectionTabIcon">🏆</span><span><span class="wqCollectionTabTitle">152 Zero to Hero</span><span class="wqCollectionTabSmall">7 ด่าน • 252 คำ • 1 บอส</span><span class="wqActiveTag">กำลังเล่นชุดนี้</span></span></a>
   <a class="wqCollectionTab" href="grammar.html"><span class="wqCollectionTabIcon">📘</span><span><span class="wqCollectionTabTitle">Grammar Adventure</span><span class="wqCollectionTabSmall">12 Tenses • บัตรจำ • Mini Quiz • สะสมดาว</span></span></a>
- </nav>
+ 
+<a class="wqCollectionTab" href="learning-hub.html"><span class="wqCollectionTabIcon">🧠</span><span><span class="wqCollectionTabTitle">เนื้อหาเพิ่มเติม</span><span class="wqCollectionTabSmall">Phrasal Verbs • Root Words • Parts of Speech</span></span></a>
+</nav>
  <div class="wqCollectionProgress" aria-label="ความคืบหน้ารวมทุกชุด">
   <div class="wqCollectionProgressTitle"><span>⚔️ ความคืบหน้าทุกชุด</span><b id="wqCollectionTotal">0 / 1,424 ภารกิจ</b></div>
   <div class="wqCollectionTrack"><i id="wqCollectionFill"></i></div>
